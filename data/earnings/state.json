@@ -1,26 +1,5 @@
 {
- "upcoming": {
-  "BORR": {
-   "date": "2026-11-18",
-   "time": "time-after-hours",
-   "name": "Borr Drilling Limited",
-   "eps_forecast": "($0.11)",
-   "estimates": "1",
-   "last_year_eps": "$0.10",
-   "quarter": "Sep/2026",
-   "src": "⭐"
-  },
-  "HAFN": {
-   "date": "2026-11-18",
-   "time": "time-pre-market",
-   "name": "Hafnia Limited",
-   "eps_forecast": "",
-   "estimates": "1",
-   "last_year_eps": "$0.18",
-   "quarter": "Sep/2026",
-   "src": "⭐"
-  }
- },
+ "upcoming": {},
  "sent": {
   "RIG": {
    "for": "2026-11-02",
@@ -114,7 +93,7 @@
    "d1": true
   }
  },
- "weekly_sent": "2026-11-23",
+ "weekly_sent": "2026-11-30",
  "last_materials": {
   "RIG": {
    "accession": "0001451505-26-000083",

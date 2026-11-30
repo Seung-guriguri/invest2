@@ -1,0 +1,85 @@
+{
+ "date": "2026-11-30",
+ "days": [
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28"
+ ],
+ "sources": {
+  "wallstreetbets": [
+   {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "mentions": 3161,
+    "upvotes": 41707,
+    "days": 5
+   },
+   {
+    "ticker": "SPY",
+    "name": "SPDR S&amp;P 500 ETF Trust",
+    "mentions": 1358,
+    "upvotes": 4030,
+    "days": 5
+   },
+   {
+    "ticker": "QQQ",
+    "name": "Invesco QQQ ETF",
+    "mentions": 688,
+    "upvotes": 1955,
+    "days": 5
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron Technology",
+    "mentions": 431,
+    "upvotes": 1450,
+    "days": 5
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "mentions": 416,
+    "upvotes": 1721,
+    "days": 5
+   },
+   {
+    "ticker": "SNDK",
+    "name": "Sandisk",
+    "mentions": 287,
+    "upvotes": 666,
+    "days": 5
+   },
+   {
+    "ticker": "SOXL",
+    "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
+    "mentions": 283,
+    "upvotes": 645,
+    "days": 5
+   },
+   {
+    "ticker": "DTE",
+    "name": "DTE Energy",
+    "mentions": 251,
+    "upvotes": 1398,
+    "days": 5
+   },
+   {
+    "ticker": "DELL",
+    "name": "Dell",
+    "mentions": 236,
+    "upvotes": 520,
+    "days": 4
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "mentions": 211,
+    "upvotes": 576,
+    "days": 5
+   }
+  ],
+  "dividends": []
+ }
+}
