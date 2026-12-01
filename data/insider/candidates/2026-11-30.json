@@ -1,0 +1,452 @@
+{
+ "filing_days": [
+  "2026-11-30"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "OTF",
+   "issuer": "Blue Owl Technology Finance Corp.",
+   "issuer_cik": "1747777",
+   "score": 14,
+   "breakdown": {
+    "amount": 1,
+    "role": 3,
+    "cap": 1,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 199301,
+   "market_cap": 4177609581,
+   "avg_price": 9.3349,
+   "price_at_run": 9.23,
+   "drawdown_52w": 0.3776705698672912,
+   "holding_increase": 3.9217,
+   "cluster_size": 2,
+   "tx_date": "2026-11-25",
+   "filed": "2026-11-30",
+   "insiders": [
+    {
+     "name": "Lamm, Jonathan",
+     "roles": [
+      "CFO"
+     ],
+     "value": 199301
+    }
+   ]
+  },
+  {
+   "symbol": "FIVN",
+   "issuer": "Five9, Inc.",
+   "issuer_cik": "1288847",
+   "score": 10,
+   "breakdown": {
+    "amount": 3,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 1495022,
+   "market_cap": 1724378610,
+   "avg_price": 24.13,
+   "price_at_run": 22.9,
+   "drawdown_52w": 0.39675000000000005,
+   "holding_increase": 0.0864,
+   "cluster_size": 1,
+   "tx_date": "2026-11-27",
+   "filed": "2026-11-30",
+   "insiders": [
+    {
+     "name": "Mathradas Amit",
+     "roles": [
+      "CEO"
+     ],
+     "value": 1495022
+    }
+   ]
+  },
+  {
+   "symbol": "RELY",
+   "issuer": "Remitly Global, Inc.",
+   "issuer_cik": "1782170",
+   "score": 9,
+   "breakdown": {
+    "amount": 3,
+    "role": 2,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 1089000,
+   "market_cap": 4793881568,
+   "avg_price": 21.78,
+   "price_at_run": 22.4,
+   "drawdown_52w": 0.2221428571428571,
+   "holding_increase": 0.0696,
+   "cluster_size": 1,
+   "tx_date": "2026-11-30",
+   "filed": "2026-11-30",
+   "insiders": [
+    {
+     "name": "Gunningham Sebastian J",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 1089000
+    }
+   ]
+  },
+  {
+   "symbol": "LINC",
+   "issuer": "LINCOLN EDUCATIONAL SERVICES CORP",
+   "issuer_cik": "1286613",
+   "score": 9,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 318750,
+   "market_cap": 687351900,
+   "avg_price": 21.25,
+   "price_at_run": 22.33,
+   "drawdown_52w": 0.6228257021219779,
+   "holding_increase": 0.3394,
+   "cluster_size": 1,
+   "tx_date": "2026-11-25",
+   "filed": "2026-11-30",
+   "insiders": [
+    {
+     "name": "BURKE JAMES J JR",
+     "roles": [
+      "이사"
+     ],
+     "value": 318750
+    }
+   ]
+  },
+  {
+   "symbol": "BFC",
+   "issuer": "Bank First Corp",
+   "issuer_cik": "1746109",
+   "score": 9,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 0,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 147474,
+   "market_cap": 1589733045,
+   "avg_price": 147.4745,
+   "price_at_run": 143.93,
+   "drawdown_52w": 0.0730705572440501,
+   "holding_increase": "new",
+   "cluster_size": 1,
+   "tx_date": "2026-11-06",
+   "filed": "2026-11-30",
+   "insiders": [
+    {
+     "name": "Kantamneni SriRaj",
+     "roles": [
+      "이사"
+     ],
+     "value": 147474
+    }
+   ]
+  },
+  {
+   "symbol": "LUMN",
+   "issuer": "Lumen Technologies, Inc.",
+   "issuer_cik": "18926",
+   "score": 9,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 105000,
+   "market_cap": 4124170708,
+   "avg_price": 3.5,
+   "price_at_run": 4.0,
+   "drawdown_52w": 0.6902654919537318,
+   "holding_increase": 1.0819,
+   "cluster_size": 1,
+   "tx_date": "2026-11-25",
+   "filed": "2026-11-30",
+   "insiders": [
+    {
+     "name": "Hinshaw John M",
+     "roles": [
+      "이사"
+     ],
+     "value": 105000
+    }
+   ]
+  },
+  {
+   "symbol": "KYMR",
+   "issuer": "Kymera Therapeutics, Inc.",
+   "issuer_cik": "1815442",
+   "score": 8,
+   "breakdown": {
+    "amount": 4,
+    "role": 1,
+    "cap": 0,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 624999973,
+   "market_cap": 14769251681,
+   "avg_price": 150.37,
+   "price_at_run": 173.0,
+   "drawdown_52w": 0.16461111111111126,
+   "holding_increase": "new",
+   "cluster_size": 1,
+   "tx_date": "2026-11-25",
+   "filed": "2026-11-30",
+   "insiders": [
+    {
+     "name": "BAKER BROS. ADVISORS LP",
+     "roles": [
+      "이사"
+     ],
+     "value": 624999973
+    }
+   ]
+  },
+  {
+   "symbol": "BG",
+   "issuer": "Bunge Global SA",
+   "issuer_cik": "1996862",
+   "score": 8,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 0,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 441850,
+   "market_cap": 17183418603,
+   "avg_price": 88.37,
+   "price_at_run": 89.43,
+   "drawdown_52w": 0.3447764276760299,
+   "holding_increase": 0.1829,
+   "cluster_size": 2,
+   "tx_date": "2026-11-25",
+   "filed": "2026-11-30",
+   "insiders": [
+    {
+     "name": "Mahoney Christopher",
+     "roles": [
+      "이사"
+     ],
+     "value": 441850
+    }
+   ]
+  },
+  {
+   "symbol": "PFLT",
+   "issuer": "PennantPark Floating Rate Capital Ltd.",
+   "issuer_cik": "1504619",
+   "score": 8,
+   "breakdown": {
+    "amount": 1,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 206936,
+   "market_cap": 646900682,
+   "avg_price": 6.4667,
+   "price_at_run": 6.52,
+   "drawdown_52w": 0.33674487179487167,
+   "holding_increase": 0.093,
+   "cluster_size": 1,
+   "tx_date": "2026-11-25",
+   "filed": "2026-11-30",
+   "insiders": [
+    {
+     "name": "PENN ARTHUR H",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 206936
+    }
+   ]
+  },
+  {
+   "symbol": "COHR",
+   "issuer": "COHERENT CORP.",
+   "issuer_cik": "820318",
+   "score": 7,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 0,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 2201294,
+   "market_cap": 47790051446,
+   "avg_price": 195.6705,
+   "price_at_run": 242.64,
+   "drawdown_52w": 0.5552942144040405,
+   "holding_increase": 0.0447,
+   "cluster_size": 1,
+   "tx_date": "2026-11-25",
+   "filed": "2026-11-30",
+   "insiders": [
+    {
+     "name": "PAGLIUCA STEPHEN G",
+     "roles": [
+      "이사"
+     ],
+     "value": 2201294
+    }
+   ]
+  },
+  {
+   "symbol": "BORR",
+   "issuer": "Borr Drilling Ltd",
+   "issuer_cik": "1715497",
+   "score": 7,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 2087850,
+   "market_cap": 1357892152,
+   "avg_price": 4.1757,
+   "price_at_run": 4.42,
+   "drawdown_52w": 0.37254697695640615,
+   "holding_increase": 0.01,
+   "cluster_size": 1,
+   "tx_date": "2026-11-27",
+   "filed": "2026-11-30",
+   "insiders": [
+    {
+     "name": "Troim Tor Olav",
+     "roles": [
+      "이사"
+     ],
+     "value": 2087850
+    }
+   ]
+  },
+  {
+   "symbol": "ET",
+   "issuer": "Energy Transfer LP",
+   "issuer_cik": "1276187",
+   "score": 5,
+   "breakdown": {
+    "amount": 4,
+    "role": 1,
+    "cap": 0,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 18816000,
+   "market_cap": 66232969575,
+   "avg_price": 18.816,
+   "price_at_run": 19.23,
+   "drawdown_52w": 0.13846154448078463,
+   "holding_increase": 0.0032,
+   "cluster_size": 1,
+   "tx_date": "2026-11-25",
+   "filed": "2026-11-30",
+   "insiders": [
+    {
+     "name": "WARREN KELCY L",
+     "roles": [
+      "이사"
+     ],
+     "value": 18816000
+    }
+   ]
+  },
+  {
+   "symbol": "USAC",
+   "issuer": "USA Compression Partners, LP",
+   "issuer_cik": "1522727",
+   "score": 5,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": false,
+   "total_value": 119900,
+   "market_cap": 3391715317,
+   "avg_price": 23.98,
+   "price_at_run": 23.4,
+   "drawdown_52w": 0.21505726353964705,
+   "holding_increase": 0.1146,
+   "cluster_size": 1,
+   "tx_date": "2026-11-30",
+   "filed": "2026-11-30",
+   "insiders": [
+    {
+     "name": "Whitehurst Bradford D.",
+     "roles": [
+      "이사"
+     ],
+     "value": 119900
+    }
+   ]
+  }
+ ]
+}
