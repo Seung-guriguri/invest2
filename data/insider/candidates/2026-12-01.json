@@ -1,0 +1,453 @@
+{
+ "filing_days": [
+  "2026-12-01"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "BKD",
+   "issuer": "Brookdale Senior Living Inc.",
+   "issuer_cik": "1332349",
+   "score": 13,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 1,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 460760,
+   "market_cap": 2170596610,
+   "avg_price": 9.2152,
+   "price_at_run": 9.07,
+   "drawdown_52w": 0.4607840890741849,
+   "holding_increase": 2.165,
+   "cluster_size": 2,
+   "tx_date": "2026-12-01",
+   "filed": "2026-12-01",
+   "insiders": [
+    {
+     "name": "FIORAVANTI MARK",
+     "roles": [
+      "이사"
+     ],
+     "value": 460760
+    }
+   ]
+  },
+  {
+   "symbol": "APLD",
+   "issuer": "Applied Digital Corp.",
+   "issuer_cik": "1144879",
+   "score": 11,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 1,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 275800,
+   "market_cap": 4623499371,
+   "avg_price": 13.79,
+   "price_at_run": 15.29,
+   "drawdown_52w": 0.7281419336654019,
+   "holding_increase": 0.1003,
+   "cluster_size": 2,
+   "tx_date": "2026-11-30",
+   "filed": "2026-12-01",
+   "insiders": [
+    {
+     "name": "MILLER DOUGLAS S",
+     "roles": [
+      "이사"
+     ],
+     "value": 275800
+    }
+   ]
+  },
+  {
+   "symbol": "TMS",
+   "issuer": "Teamshares Inc",
+   "issuer_cik": "2048951",
+   "score": 11,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 122048,
+   "market_cap": 329868007,
+   "avg_price": 4.28,
+   "price_at_run": 4.55,
+   "drawdown_52w": 0.6757575710723989,
+   "holding_increase": 0.1899,
+   "cluster_size": 4,
+   "tx_date": "2026-11-30",
+   "filed": "2026-12-01",
+   "insiders": [
+    {
+     "name": "Moore Evan Charles",
+     "roles": [
+      "이사"
+     ],
+     "value": 122048
+    }
+   ]
+  },
+  {
+   "symbol": "CHRN",
+   "issuer": "ChronoScale Holdings Corp",
+   "issuer_cik": "1549084",
+   "score": 10,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 2
+   },
+   "sent": true,
+   "total_value": 994200,
+   "market_cap": 1677743447,
+   "avg_price": 9.942,
+   "price_at_run": 11.52,
+   "drawdown_52w": 0.6686,
+   "holding_increase": 0.5,
+   "cluster_size": 1,
+   "tx_date": "2026-11-27",
+   "filed": "2026-12-01",
+   "insiders": [
+    {
+     "name": "Cummins Wes",
+     "roles": [
+      "이사"
+     ],
+     "value": 994200
+    }
+   ]
+  },
+  {
+   "symbol": "NAT",
+   "issuer": "NORDIC AMERICAN TANKERS Ltd",
+   "issuer_cik": "1000177",
+   "score": 9,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 1374000,
+   "market_cap": 1435669495,
+   "avg_price": 6.87,
+   "price_at_run": 6.78,
+   "drawdown_52w": 0.22635136132174105,
+   "holding_increase": 0.0317,
+   "cluster_size": 1,
+   "tx_date": "2026-12-01",
+   "filed": "2026-12-01",
+   "insiders": [
+    {
+     "name": "Hansson Alexander",
+     "roles": [
+      "이사"
+     ],
+     "value": 1374000
+    }
+   ]
+  },
+  {
+   "symbol": "UMAC",
+   "issuer": "Unusual Machines, Inc.",
+   "issuer_cik": "1956955",
+   "score": 9,
+   "breakdown": {
+    "amount": 2,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 991590,
+   "market_cap": 569990488,
+   "avg_price": 9.9159,
+   "price_at_run": 10.98,
+   "drawdown_52w": 0.7160882903119508,
+   "holding_increase": 0.0629,
+   "cluster_size": 1,
+   "tx_date": "2026-11-30",
+   "filed": "2026-12-01",
+   "insiders": [
+    {
+     "name": "Evans Allan Thomas",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 991590
+    }
+   ]
+  },
+  {
+   "symbol": "CRML",
+   "issuer": "Critical Metals Corp.",
+   "issuer_cik": "1951089",
+   "score": 9,
+   "breakdown": {
+    "amount": 2,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 391230,
+   "market_cap": 467440135,
+   "avg_price": 2.9,
+   "price_at_run": 3.18,
+   "drawdown_52w": 0.8673376066317795,
+   "holding_increase": 0.0171,
+   "cluster_size": 1,
+   "tx_date": "2026-11-30",
+   "filed": "2026-12-01",
+   "insiders": [
+    {
+     "name": "Sage Antony William Paul",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 391230
+    }
+   ]
+  },
+  {
+   "symbol": "UVV",
+   "issuer": "UNIVERSAL CORP /VA/",
+   "issuer_cik": "102037",
+   "score": 8,
+   "breakdown": {
+    "amount": 1,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 200861,
+   "market_cap": 833808384,
+   "avg_price": 32.8527,
+   "price_at_run": 33.45,
+   "drawdown_52w": 0.4467379688606872,
+   "holding_increase": 0.0497,
+   "cluster_size": 1,
+   "tx_date": "2026-11-27",
+   "filed": "2026-12-01",
+   "insiders": [
+    {
+     "name": "Wigner Preston Douglas",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 200861
+    }
+   ]
+  },
+  {
+   "symbol": "TRMD",
+   "issuer": "TORM plc",
+   "issuer_cik": "1655891",
+   "score": 8,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 0,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 100491,
+   "market_cap": 3585151174,
+   "avg_price": 34.76,
+   "price_at_run": 35.38,
+   "drawdown_52w": 0.19741401759834032,
+   "holding_increase": "new",
+   "cluster_size": 1,
+   "tx_date": "2026-11-30",
+   "filed": "2026-12-01",
+   "insiders": [
+    {
+     "name": "Smith Simon Mackenzie",
+     "roles": [
+      "이사"
+     ],
+     "value": 100491
+    }
+   ]
+  },
+  {
+   "symbol": "NLY",
+   "issuer": "ANNALY CAPITAL MANAGEMENT INC",
+   "issuer_cik": "1043219",
+   "score": 7,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 0,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 875000,
+   "market_cap": 13874266937,
+   "avg_price": 17.5,
+   "price_at_run": 17.61,
+   "drawdown_52w": 0.2862969138135133,
+   "holding_increase": 1.0,
+   "cluster_size": 1,
+   "tx_date": "2026-11-30",
+   "filed": "2026-12-01",
+   "insiders": [
+    {
+     "name": "Wede Scott",
+     "roles": [
+      "이사"
+     ],
+     "value": 875000
+    }
+   ]
+  },
+  {
+   "symbol": "PLUG",
+   "issuer": "PLUG POWER INC",
+   "issuer_cik": "1093691",
+   "score": 7,
+   "breakdown": {
+    "amount": 1,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 108500,
+   "market_cap": 1608702596,
+   "avg_price": 1.085,
+   "price_at_run": 1.15,
+   "drawdown_52w": 0.7494226283793219,
+   "holding_increase": 0.2653,
+   "cluster_size": 1,
+   "tx_date": "2026-11-30",
+   "filed": "2026-12-01",
+   "insiders": [
+    {
+     "name": "Crespo Jose Luis",
+     "roles": [
+      "CEO"
+     ],
+     "value": 108500
+    }
+   ]
+  },
+  {
+   "symbol": "BANC",
+   "issuer": "BANC OF CALIFORNIA, INC.",
+   "issuer_cik": "1169770",
+   "score": 7,
+   "breakdown": {
+    "amount": 1,
+    "role": 3,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 0,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 100030,
+   "market_cap": 2578195150,
+   "avg_price": 24.76,
+   "price_at_run": 16.32,
+   "drawdown_52w": -0.12904695191254967,
+   "holding_increase": 0.0668,
+   "cluster_size": 1,
+   "tx_date": "2026-11-27",
+   "filed": "2026-12-01",
+   "insiders": [
+    {
+     "name": "Kauder Joseph",
+     "roles": [
+      "CFO"
+     ],
+     "value": 100030
+    }
+   ]
+  },
+  {
+   "symbol": "YUMC",
+   "issuer": "Yum China Holdings, Inc.",
+   "issuer_cik": "1673358",
+   "score": 5,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 0,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 0,
+    "holding": 1
+   },
+   "sent": false,
+   "total_value": 201621,
+   "market_cap": 17321350507,
+   "avg_price": 52.9327,
+   "price_at_run": 51.42,
+   "drawdown_52w": 0.09346306647854008,
+   "holding_increase": 0.4383,
+   "cluster_size": 1,
+   "tx_date": "2026-11-27",
+   "filed": "2026-12-01",
+   "insiders": [
+    {
+     "name": "DIMITRIEF ALEXANDER",
+     "roles": [
+      "이사"
+     ],
+     "value": 201621
+    }
+   ]
+  }
+ ]
+}
