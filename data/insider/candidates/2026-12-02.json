@@ -1,0 +1,283 @@
+{
+ "filing_days": [
+  "2026-12-02"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "IESC",
+   "issuer": "IES Holdings, Inc.",
+   "issuer_cik": "1048268",
+   "score": 13,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 1,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 485475,
+   "market_cap": 8177954662,
+   "avg_price": 194.19,
+   "price_at_run": 204.9,
+   "drawdown_52w": 0.5243414099583635,
+   "holding_increase": "new",
+   "cluster_size": 3,
+   "tx_date": "2026-11-30",
+   "filed": "2026-12-02",
+   "insiders": [
+    {
+     "name": "Fouts John Louis",
+     "roles": [
+      "이사"
+     ],
+     "value": 485475
+    }
+   ]
+  },
+  {
+   "symbol": "PFLT",
+   "issuer": "PennantPark Floating Rate Capital Ltd.",
+   "issuer_cik": "1504619",
+   "score": 10,
+   "breakdown": {
+    "amount": 2,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 263548,
+   "market_cap": 648885040,
+   "avg_price": 6.5887,
+   "price_at_run": 6.54,
+   "drawdown_52w": 0.3242358974358974,
+   "holding_increase": 0.1064,
+   "cluster_size": 1,
+   "tx_date": "2026-11-30",
+   "filed": "2026-12-02",
+   "insiders": [
+    {
+     "name": "PENN ARTHUR H",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 263548
+    }
+   ]
+  },
+  {
+   "symbol": "LRN",
+   "issuer": "Stride, Inc.",
+   "issuer_cik": "1157408",
+   "score": 7,
+   "breakdown": {
+    "amount": 4,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 9707660,
+   "market_cap": 3343724791,
+   "avg_price": 77.7166,
+   "price_at_run": 79.52,
+   "drawdown_52w": 0.2503461699640934,
+   "holding_increase": 0.0558,
+   "cluster_size": 1,
+   "tx_date": "2026-11-30",
+   "filed": "2026-12-02",
+   "insiders": [
+    {
+     "name": "Haggart Dylan G.",
+     "roles": [
+      "이사"
+     ],
+     "value": 9707660
+    }
+   ]
+  },
+  {
+   "symbol": "CWBC",
+   "issuer": "Community West Bancshares",
+   "issuer_cik": "1127371",
+   "score": 7,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 155675,
+   "market_cap": 648331741,
+   "avg_price": 23.95,
+   "price_at_run": 23.89,
+   "drawdown_52w": 0.1498047591361289,
+   "holding_increase": 0.0108,
+   "cluster_size": 2,
+   "tx_date": "2026-12-02",
+   "filed": "2026-12-02",
+   "insiders": [
+    {
+     "name": "GILL JAGROOP",
+     "roles": [
+      "이사"
+     ],
+     "value": 155675
+    }
+   ]
+  },
+  {
+   "symbol": "LAB",
+   "issuer": "STANDARD BIOTOOLS INC.",
+   "issuer_cik": "1162194",
+   "score": 6,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 1327902,
+   "market_cap": 7923444151,
+   "avg_price": 22.1317,
+   "price_at_run": 20.07,
+   "drawdown_52w": 0.6323636536071584,
+   "holding_increase": null,
+   "cluster_size": 1,
+   "tx_date": "2026-11-30",
+   "filed": "2026-12-02",
+   "insiders": [
+    {
+     "name": "Casdin Partners Master Fund, L.P.",
+     "roles": [
+      "이사"
+     ],
+     "value": 1327902
+    }
+   ]
+  },
+  {
+   "symbol": "GPRE",
+   "issuer": "Green Plains Inc.",
+   "issuer_cik": "1309402",
+   "score": 6,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": false,
+   "total_value": 105840,
+   "market_cap": 831191374,
+   "avg_price": 11.76,
+   "price_at_run": 11.77,
+   "drawdown_52w": 0.40152670593895956,
+   "holding_increase": 0.174,
+   "cluster_size": 1,
+   "tx_date": "2026-12-02",
+   "filed": "2026-12-02",
+   "insiders": [
+    {
+     "name": "Sweeney Patrick Francis",
+     "roles": [
+      "이사"
+     ],
+     "value": 105840
+    }
+   ]
+  },
+  {
+   "symbol": "MTDR",
+   "issuer": "Matador Resources Co",
+   "issuer_cik": "1520006",
+   "score": 5,
+   "breakdown": {
+    "amount": 1,
+    "role": 2,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 115066,
+   "market_cap": 6245550154,
+   "avg_price": 50.69,
+   "price_at_run": 50.47,
+   "drawdown_52w": 0.2416217418123261,
+   "holding_increase": 0.0204,
+   "cluster_size": 1,
+   "tx_date": "2026-12-01",
+   "filed": "2026-12-02",
+   "insiders": [
+    {
+     "name": "Foran Joseph Wm",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 115066
+    }
+   ]
+  },
+  {
+   "symbol": "FCPT",
+   "issuer": "Four Corners Property Trust, Inc.",
+   "issuer_cik": "1650132",
+   "score": 4,
+   "breakdown": {
+    "amount": 1,
+    "role": 2,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 150001,
+   "market_cap": 2515616826,
+   "avg_price": 22.8869,
+   "price_at_run": 22.92,
+   "drawdown_52w": 0.1479188577836581,
+   "holding_increase": 0.0082,
+   "cluster_size": 1,
+   "tx_date": "2026-12-02",
+   "filed": "2026-12-02",
+   "insiders": [
+    {
+     "name": "Lenehan William H",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 150001
+    }
+   ]
+  }
+ ]
+}
