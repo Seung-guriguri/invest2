@@ -284,7 +284,8 @@ def collect(sec, day):
             continue
         value = purchase_value(doc)
         priced = [p for p in doc["purchases"] if p["price"] > 0]
-        avg_price = value / sum(p["shares"] for p in priced) if priced else 0
+        priced_shares = sum(p["shares"] for p in priced)
+        avg_price = value / priced_shares if priced_shares > 0 else 0
         owner = doc["owners"][0]
         tx_dates = [p["date"] for p in doc["purchases"] if re.match(r"\d{4}-\d{2}-\d{2}$", p["date"])]
         buys.append({**doc, "owner": owner, "roles": roles(owner), "value": value, "avg_price": avg_price,
