@@ -1,0 +1,289 @@
+{
+ "filing_days": [
+  "2026-12-03"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "ABTC",
+   "issuer": "American Bitcoin Corp.",
+   "issuer_cik": "1755953",
+   "score": 13,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 4307674,
+   "market_cap": 414840054,
+   "avg_price": 5.9829,
+   "price_at_run": 5.01,
+   "drawdown_52w": 0.854431104815287,
+   "holding_increase": 1.3711,
+   "cluster_size": 2,
+   "tx_date": "2026-12-02",
+   "filed": "2026-12-03",
+   "insiders": [
+    {
+     "name": "Mateen Justin",
+     "roles": [
+      "이사"
+     ],
+     "value": 4038592
+    },
+    {
+     "name": "Busch Richard",
+     "roles": [
+      "이사"
+     ],
+     "value": 269082
+    }
+   ]
+  },
+  {
+   "symbol": "FIVN",
+   "issuer": "Five9, Inc.",
+   "issuer_cik": "1288847",
+   "score": 13,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 2
+   },
+   "sent": true,
+   "total_value": 288750,
+   "market_cap": 1923171603,
+   "avg_price": 26.25,
+   "price_at_run": 25.54,
+   "drawdown_52w": 0.34375,
+   "holding_increase": 0.5156,
+   "cluster_size": 2,
+   "tx_date": "2026-12-02",
+   "filed": "2026-12-03",
+   "insiders": [
+    {
+     "name": "Ramakrishna Sudhakar",
+     "roles": [
+      "이사"
+     ],
+     "value": 288750
+    }
+   ]
+  },
+  {
+   "symbol": "GPRE",
+   "issuer": "Green Plains Inc.",
+   "issuer_cik": "1309402",
+   "score": 11,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 116900,
+   "market_cap": 851671025,
+   "avg_price": 11.69,
+   "price_at_run": 12.06,
+   "drawdown_52w": 0.4050890469750372,
+   "holding_increase": 0.2205,
+   "cluster_size": 5,
+   "tx_date": "2026-12-02",
+   "filed": "2026-12-03",
+   "insiders": [
+    {
+     "name": "GRASSI CARL J.",
+     "roles": [
+      "이사"
+     ],
+     "value": 116900
+    }
+   ]
+  },
+  {
+   "symbol": "KRT",
+   "issuer": "Karat Packaging Inc.",
+   "issuer_cik": "1758021",
+   "score": 10,
+   "breakdown": {
+    "amount": 3,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 1136975,
+   "market_cap": 701548276,
+   "avg_price": 34.7295,
+   "price_at_run": 35.07,
+   "drawdown_52w": 0.38050504649691996,
+   "holding_increase": 0.0054,
+   "cluster_size": 1,
+   "tx_date": "2026-12-02",
+   "filed": "2026-12-03",
+   "insiders": [
+    {
+     "name": "Yu Alan",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 1136975
+    }
+   ]
+  },
+  {
+   "symbol": "ADEA",
+   "issuer": "Adeia Inc.",
+   "issuer_cik": "1803696",
+   "score": 10,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 162700,
+   "market_cap": 1764777300,
+   "avg_price": 16.27,
+   "price_at_run": 15.99,
+   "drawdown_52w": 0.5262085053085278,
+   "holding_increase": 0.0853,
+   "cluster_size": 2,
+   "tx_date": "2026-12-01",
+   "filed": "2026-12-03",
+   "insiders": [
+    {
+     "name": "MOLONEY DANIEL M",
+     "roles": [
+      "이사"
+     ],
+     "value": 162700
+    }
+   ]
+  },
+  {
+   "symbol": "FUN",
+   "issuer": "Six Flags Entertainment Corporation/NEW",
+   "issuer_cik": "1999001",
+   "score": 7,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 4079050,
+   "market_cap": 1208278986,
+   "avg_price": 11.8233,
+   "price_at_run": 11.81,
+   "drawdown_52w": 0.5501014830893249,
+   "holding_increase": 0.0426,
+   "cluster_size": 1,
+   "tx_date": "2026-12-01",
+   "filed": "2026-12-03",
+   "insiders": [
+    {
+     "name": "JAFFER REHAN",
+     "roles": [
+      "이사"
+     ],
+     "value": 4079050
+    }
+   ]
+  },
+  {
+   "symbol": "CGON",
+   "issuer": "CG Oncology, Inc.",
+   "issuer_cik": "1991792",
+   "score": 6,
+   "breakdown": {
+    "amount": 3,
+    "role": 2,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 1706400,
+   "market_cap": 7653737912,
+   "avg_price": 85.32,
+   "price_at_run": 85.69,
+   "drawdown_52w": 0.10170565398520193,
+   "holding_increase": 0.0874,
+   "cluster_size": 1,
+   "tx_date": "2026-12-03",
+   "filed": "2026-12-03",
+   "insiders": [
+    {
+     "name": "Kuan Arthur",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 1706400
+    }
+   ]
+  },
+  {
+   "symbol": "NTB",
+   "issuer": "Bank of N.T. Butterfield & Son Ltd",
+   "issuer_cik": "1653242",
+   "score": 4,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 268500,
+   "market_cap": 2104075065,
+   "avg_price": 53.7,
+   "price_at_run": 52.67,
+   "drawdown_52w": 0.16316033142747077,
+   "holding_increase": 0.0203,
+   "cluster_size": 1,
+   "tx_date": "2026-12-02",
+   "filed": "2026-12-03",
+   "insiders": [
+    {
+     "name": "Lynch Mark T",
+     "roles": [
+      "이사"
+     ],
+     "value": 268500
+    }
+   ]
+  }
+ ]
+}
