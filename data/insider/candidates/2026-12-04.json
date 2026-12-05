@@ -1,0 +1,214 @@
+{
+ "filing_days": [
+  "2026-12-04"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "ECVT",
+   "issuer": "Ecovyst Inc.",
+   "issuer_cik": "1708035",
+   "score": 11,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 100165,
+   "market_cap": 1076378416,
+   "avg_price": 9.937,
+   "price_at_run": 9.91,
+   "drawdown_52w": 0.34126616010133926,
+   "holding_increase": 0.1727,
+   "cluster_size": 3,
+   "tx_date": "2026-12-02",
+   "filed": "2026-12-04",
+   "insiders": [
+    {
+     "name": "Althoff Donald L.",
+     "roles": [
+      "이사"
+     ],
+     "value": 100165
+    }
+   ]
+  },
+  {
+   "symbol": "XRN",
+   "issuer": "Chiron Real Estate Inc.",
+   "issuer_cik": "1533615",
+   "score": 10,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 1304440,
+   "market_cap": 429324996,
+   "avg_price": 32.5094,
+   "price_at_run": 32.41,
+   "drawdown_52w": 0.15887683040854084,
+   "holding_increase": 0.2889,
+   "cluster_size": 3,
+   "tx_date": "2026-12-02",
+   "filed": "2026-12-04",
+   "insiders": [
+    {
+     "name": "Fitzgerald Charles",
+     "roles": [
+      "이사"
+     ],
+     "value": 1304440
+    }
+   ]
+  },
+  {
+   "symbol": "PFLT",
+   "issuer": "PennantPark Floating Rate Capital Ltd.",
+   "issuer_cik": "1504619",
+   "score": 8,
+   "breakdown": {
+    "amount": 1,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 195741,
+   "market_cap": 649877219,
+   "avg_price": 6.5247,
+   "price_at_run": 6.55,
+   "drawdown_52w": 0.3308,
+   "holding_increase": 0.0721,
+   "cluster_size": 1,
+   "tx_date": "2026-12-02",
+   "filed": "2026-12-04",
+   "insiders": [
+    {
+     "name": "PENN ARTHUR H",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 195741
+    }
+   ]
+  },
+  {
+   "symbol": "FUN",
+   "issuer": "Six Flags Entertainment Corporation/NEW",
+   "issuer_cik": "1999001",
+   "score": 7,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 1841400,
+   "market_cap": 1237948834,
+   "avg_price": 11.88,
+   "price_at_run": 12.1,
+   "drawdown_52w": 0.5479452172907681,
+   "holding_increase": 0.0184,
+   "cluster_size": 1,
+   "tx_date": "2026-12-04",
+   "filed": "2026-12-04",
+   "insiders": [
+    {
+     "name": "JAFFER REHAN",
+     "roles": [
+      "이사"
+     ],
+     "value": 1841400
+    }
+   ]
+  },
+  {
+   "symbol": "HSIC",
+   "issuer": "HENRY SCHEIN INC",
+   "issuer_cik": "1000228",
+   "score": 5,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 1
+   },
+   "sent": false,
+   "total_value": 833130,
+   "market_cap": 9368141434,
+   "avg_price": 83.313,
+   "price_at_run": 84.75,
+   "drawdown_52w": 0.09619223558060574,
+   "holding_increase": 0.3618,
+   "cluster_size": 1,
+   "tx_date": "2026-12-03",
+   "filed": "2026-12-04",
+   "insiders": [
+    {
+     "name": "DANIEL WILLIAM K",
+     "roles": [
+      "이사"
+     ],
+     "value": 833130
+    }
+   ]
+  },
+  {
+   "symbol": "NBBK",
+   "issuer": "NB Bancorp, Inc.",
+   "issuer_cik": "1979330",
+   "score": 5,
+   "breakdown": {
+    "amount": 1,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 103600,
+   "market_cap": 915368256,
+   "avg_price": 20.72,
+   "price_at_run": 20.89,
+   "drawdown_52w": 0.11717083058412092,
+   "holding_increase": 0.0103,
+   "cluster_size": 1,
+   "tx_date": "2026-12-03",
+   "filed": "2026-12-04",
+   "insiders": [
+    {
+     "name": "CAMPANELLI JOSEPH P",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 103600
+    }
+   ]
+  }
+ ]
+}

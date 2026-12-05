@@ -1,0 +1,607 @@
+{
+ "date": "2026-12-05",
+ "sources": {
+  "wallstreetbets": [
+   {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "mentions": 1039,
+    "upvotes": 3625
+   },
+   {
+    "ticker": "SPY",
+    "name": "SPDR S&amp;P 500 ETF Trust",
+    "mentions": 279,
+    "upvotes": 621
+   },
+   {
+    "ticker": "MSTR",
+    "name": "MicroStrategy",
+    "mentions": 185,
+    "upvotes": 887
+   },
+   {
+    "ticker": "QQQ",
+    "name": "Invesco QQQ ETF",
+    "mentions": 155,
+    "upvotes": 631
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "mentions": 101,
+    "upvotes": 312
+   },
+   {
+    "ticker": "SNDK",
+    "name": "Sandisk",
+    "mentions": 99,
+    "upvotes": 290
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron Technology",
+    "mentions": 73,
+    "upvotes": 191
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "mentions": 58,
+    "upvotes": 126
+   },
+   {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "mentions": 58,
+    "upvotes": 104
+   },
+   {
+    "ticker": "DTE",
+    "name": "DTE Energy",
+    "mentions": 57,
+    "upvotes": 676
+   },
+   {
+    "ticker": "VOO",
+    "name": "Vanguard S&amp;P 500 ETF",
+    "mentions": 57,
+    "upvotes": 499
+   },
+   {
+    "ticker": "SOXL",
+    "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
+    "mentions": 49,
+    "upvotes": 96
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "mentions": 44,
+    "upvotes": 171
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet (Google)",
+    "mentions": 41,
+    "upvotes": 84
+   },
+   {
+    "ticker": "GOOG",
+    "name": "Alphabet (Google)",
+    "mentions": 39,
+    "upvotes": 128
+   },
+   {
+    "ticker": "SPCX",
+    "name": "SpaceX",
+    "mentions": 34,
+    "upvotes": 128
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "mentions": 33,
+    "upvotes": 60
+   },
+   {
+    "ticker": "AM",
+    "name": "Antero Midstream",
+    "mentions": 30,
+    "upvotes": 42
+   },
+   {
+    "ticker": "ET",
+    "name": "Energy Transfer Partners",
+    "mentions": 29,
+    "upvotes": 51
+   },
+   {
+    "ticker": "RDDT",
+    "name": "Reddit",
+    "mentions": 28,
+    "upvotes": 69
+   },
+   {
+    "ticker": "BYND",
+    "name": "Beyond Meat",
+    "mentions": 27,
+    "upvotes": 51
+   },
+   {
+    "ticker": "GLD",
+    "name": "SSgA SPDR Gold Shares",
+    "mentions": 25,
+    "upvotes": 42
+   },
+   {
+    "ticker": "SMCI",
+    "name": "Supermicro",
+    "mentions": 24,
+    "upvotes": 108
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "mentions": 22,
+    "upvotes": 39
+   },
+   {
+    "ticker": "IT",
+    "name": "Gartner",
+    "mentions": 22,
+    "upvotes": 41
+   },
+   {
+    "ticker": "YOU",
+    "name": "CLEAR Secure",
+    "mentions": 20,
+    "upvotes": 190
+   },
+   {
+    "ticker": "DJT",
+    "name": "Trump Media &amp; Technology Group",
+    "mentions": 20,
+    "upvotes": 119
+   },
+   {
+    "ticker": "NBIS",
+    "name": "Nebius Group",
+    "mentions": 20,
+    "upvotes": 37
+   },
+   {
+    "ticker": "VTI",
+    "name": "Vanguard Total Stock Market ETF",
+    "mentions": 19,
+    "upvotes": 523
+   },
+   {
+    "ticker": "NOW",
+    "name": "ServiceNow",
+    "mentions": 18,
+    "upvotes": 30
+   },
+   {
+    "ticker": "ASTS",
+    "name": "AST SpaceMobile",
+    "mentions": 18,
+    "upvotes": 24
+   },
+   {
+    "ticker": "INTC",
+    "name": "Intel",
+    "mentions": 16,
+    "upvotes": 36
+   },
+   {
+    "ticker": "GME",
+    "name": "GameStop",
+    "mentions": 16,
+    "upvotes": 61
+   },
+   {
+    "ticker": "META",
+    "name": "Meta Platforms (Facebook)",
+    "mentions": 16,
+    "upvotes": 55
+   },
+   {
+    "ticker": "SO",
+    "name": "Southern Company",
+    "mentions": 14,
+    "upvotes": 29
+   },
+   {
+    "ticker": "ASML",
+    "name": "ASML",
+    "mentions": 13,
+    "upvotes": 21
+   },
+   {
+    "ticker": "IQ",
+    "name": "iQIYI",
+    "mentions": 13,
+    "upvotes": 33
+   },
+   {
+    "ticker": "SCHD",
+    "name": "Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF",
+    "mentions": 13,
+    "upvotes": 33
+   },
+   {
+    "ticker": "SOXS",
+    "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bear 3X Share",
+    "mentions": 13,
+    "upvotes": 20
+   },
+   {
+    "ticker": "HOOD",
+    "name": "Robinhood",
+    "mentions": 13,
+    "upvotes": 17
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "mentions": 12,
+    "upvotes": 15
+   },
+   {
+    "ticker": "IP",
+    "name": "International Paper",
+    "mentions": 12,
+    "upvotes": 10
+   },
+   {
+    "ticker": "ALL",
+    "name": "Allstate",
+    "mentions": 11,
+    "upvotes": 31
+   },
+   {
+    "ticker": "JUST",
+    "name": "Goldman Sachs ETF Trust - Goldman Sachs Just Us Large Cap Equity ETF",
+    "mentions": 11,
+    "upvotes": 35
+   },
+   {
+    "ticker": "RKLB",
+    "name": "Rocket Lab USA",
+    "mentions": 11,
+    "upvotes": 24
+   },
+   {
+    "ticker": "ARR",
+    "name": "ARMOUR Residential REIT",
+    "mentions": 11,
+    "upvotes": 45
+   },
+   {
+    "ticker": "COST",
+    "name": "Costco",
+    "mentions": 10,
+    "upvotes": 18
+   },
+   {
+    "ticker": "CRWD",
+    "name": "CrowdStrike",
+    "mentions": 10,
+    "upvotes": 19
+   },
+   {
+    "ticker": "PWC",
+    "name": "Invesco Capital Management LLC - Invesco Dynamic Market ETF",
+    "mentions": 10,
+    "upvotes": 77
+   },
+   {
+    "ticker": "SGOV",
+    "name": "iShares Trust - iShares 0-3 Month Treasury Bond ETF",
+    "mentions": 10,
+    "upvotes": 19
+   },
+   {
+    "ticker": "CIA",
+    "name": "Citizens Inc",
+    "mentions": 10,
+    "upvotes": 37
+   },
+   {
+    "ticker": "IONQ",
+    "name": "IonQ",
+    "mentions": 10,
+    "upvotes": 14
+   },
+   {
+    "ticker": "CC",
+    "name": "Chemours",
+    "mentions": 9,
+    "upvotes": 36
+   },
+   {
+    "ticker": "NYT",
+    "name": "New York Times",
+    "mentions": 9,
+    "upvotes": 39
+   },
+   {
+    "ticker": "PANW",
+    "name": "Palo Alto Networks",
+    "mentions": 9,
+    "upvotes": 20
+   },
+   {
+    "ticker": "OR",
+    "name": "Osisko Gold Royalties",
+    "mentions": 9,
+    "upvotes": 11
+   },
+   {
+    "ticker": "GOAT",
+    "name": "VanEck Vectors ETF Trust - VanEck Vectors Morningstar Global Wide Moat",
+    "mentions": 9,
+    "upvotes": 108
+   },
+   {
+    "ticker": "DC",
+    "name": "Dakota Gold",
+    "mentions": 9,
+    "upvotes": 54
+   },
+   {
+    "ticker": "CRWV",
+    "name": "CoreWeave",
+    "mentions": 9,
+    "upvotes": 13
+   },
+   {
+    "ticker": "ON",
+    "name": "ON Semiconductor",
+    "mentions": 8,
+    "upvotes": 21
+   },
+   {
+    "ticker": "DOCU",
+    "name": "DocuSign",
+    "mentions": 8,
+    "upvotes": 8
+   },
+   {
+    "ticker": "AGI",
+    "name": "Alamos Gold",
+    "mentions": 8,
+    "upvotes": 17
+   },
+   {
+    "ticker": "PLTR",
+    "name": "Palantir",
+    "mentions": 8,
+    "upvotes": 46
+   },
+   {
+    "ticker": "TQQQ",
+    "name": "ProShares Trust - ProShares UltraPro QQQ",
+    "mentions": 8,
+    "upvotes": 26
+   },
+   {
+    "ticker": "CAN",
+    "name": "Canaan",
+    "mentions": 8,
+    "upvotes": 8
+   },
+   {
+    "ticker": "EU",
+    "name": "enCore Energy",
+    "mentions": 8,
+    "upvotes": 15
+   },
+   {
+    "ticker": "TSM",
+    "name": "TSMC",
+    "mentions": 7,
+    "upvotes": 18
+   },
+   {
+    "ticker": "IBM",
+    "name": "IBM",
+    "mentions": 7,
+    "upvotes": 17
+   },
+   {
+    "ticker": "GL",
+    "name": "Globe Life",
+    "mentions": 7,
+    "upvotes": 3
+   },
+   {
+    "ticker": "PS",
+    "name": "Pluralsight",
+    "mentions": 7,
+    "upvotes": 12
+   },
+   {
+    "ticker": "AMC",
+    "name": "AMC Entertainment",
+    "mentions": 7,
+    "upvotes": 19
+   },
+   {
+    "ticker": "MOD",
+    "name": "Modine Manufacturing",
+    "mentions": 7,
+    "upvotes": 17
+   },
+   {
+    "ticker": "FOR",
+    "name": "Forestar Group",
+    "mentions": 7,
+    "upvotes": 19
+   },
+   {
+    "ticker": "UP",
+    "name": "Wheels Up",
+    "mentions": 7,
+    "upvotes": 9
+   },
+   {
+    "ticker": "LINK",
+    "name": "Interlink Electronics",
+    "mentions": 7,
+    "upvotes": 10
+   },
+   {
+    "ticker": "JPM",
+    "name": "JPMorgan Chase",
+    "mentions": 6,
+    "upvotes": 3
+   },
+   {
+    "ticker": "REAL",
+    "name": "The RealReal",
+    "mentions": 6,
+    "upvotes": 34
+   },
+   {
+    "ticker": "HR",
+    "name": "Healthcare Realty",
+    "mentions": 6,
+    "upvotes": 9
+   },
+   {
+    "ticker": "BE",
+    "name": "Bloom Energy",
+    "mentions": 6,
+    "upvotes": 18
+   },
+   {
+    "ticker": "SOXX",
+    "name": "BlackRock Institutional Trust Company N.A. - BTC iShares PHLX Semicond",
+    "mentions": 6,
+    "upvotes": 18
+   },
+   {
+    "ticker": "BND",
+    "name": "Vanguard Group, Inc. - Vanguard Total Bond Market ETF",
+    "mentions": 6,
+    "upvotes": 135
+   },
+   {
+    "ticker": "TLT",
+    "name": "BlackRock Institutional Trust Company N.A. - BTC iShares 20+ Year Trea",
+    "mentions": 6,
+    "upvotes": 9
+   },
+   {
+    "ticker": "IWM",
+    "name": "BlackRock Institutional Trust Company N.A. - BTC iShares Russell 2000",
+    "mentions": 6,
+    "upvotes": 14
+   },
+   {
+    "ticker": "ECC",
+    "name": "Eagle Point Credit Company",
+    "mentions": 6,
+    "upvotes": 12
+   },
+   {
+    "ticker": "NFLX",
+    "name": "Netflix",
+    "mentions": 5,
+    "upvotes": 9
+   },
+   {
+    "ticker": "TTWO",
+    "name": "Take 2 Interactive",
+    "mentions": 5,
+    "upvotes": 9
+   },
+   {
+    "ticker": "IBKR",
+    "name": "Interactive Brokers",
+    "mentions": 5,
+    "upvotes": 14
+   },
+   {
+    "ticker": "AN",
+    "name": "AutoNation",
+    "mentions": 5,
+    "upvotes": -2
+   },
+   {
+    "ticker": "SNOW",
+    "name": "Snowflake",
+    "mentions": 5,
+    "upvotes": 9
+   },
+   {
+    "ticker": "MAGA",
+    "name": "ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF",
+    "mentions": 5,
+    "upvotes": 63
+   },
+   {
+    "ticker": "VT",
+    "name": "Vanguard Group, Inc. - Vanguard Total World Stock ETF",
+    "mentions": 5,
+    "upvotes": 15
+   },
+   {
+    "ticker": "SLV",
+    "name": "iShares Silver Trust",
+    "mentions": 5,
+    "upvotes": 10
+   },
+   {
+    "ticker": "BBC",
+    "name": "ETFis Series Trust I - Virtus LifeSci Biotech Clinical Trials ETF",
+    "mentions": 5,
+    "upvotes": 8
+   },
+   {
+    "ticker": "OPEN",
+    "name": "Opendoor",
+    "mentions": 5,
+    "upvotes": 15
+   },
+   {
+    "ticker": "OUT",
+    "name": "Outfront Media",
+    "mentions": 5,
+    "upvotes": 11
+   },
+   {
+    "ticker": "OG",
+    "name": "Onion Global",
+    "mentions": 5,
+    "upvotes": 8
+   },
+   {
+    "ticker": "QBTS",
+    "name": "D-Wave Quantum",
+    "mentions": 5,
+    "upvotes": 6
+   },
+   {
+    "ticker": "ALAB",
+    "name": "Astera Labs",
+    "mentions": 5,
+    "upvotes": 8
+   },
+   {
+    "ticker": "GO",
+    "name": "Grocery Outlet",
+    "mentions": 4,
+    "upvotes": 14
+   },
+   {
+    "ticker": "GPRO",
+    "name": "GoPro",
+    "mentions": 4,
+    "upvotes": 5
+   }
+  ]
+ }
+}
