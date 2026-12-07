@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-07",
+ "days": [
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05"
+ ],
+ "sources": {
+  "wallstreetbets": [
+   {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "mentions": 3229,
+    "upvotes": 10069,
+    "days": 5
+   },
+   {
+    "ticker": "SPY",
+    "name": "SPDR S&amp;P 500 ETF Trust",
+    "mentions": 1243,
+    "upvotes": 2851,
+    "days": 5
+   },
+   {
+    "ticker": "QQQ",
+    "name": "Invesco QQQ ETF",
+    "mentions": 626,
+    "upvotes": 1481,
+    "days": 5
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron Technology",
+    "mentions": 502,
+    "upvotes": 1118,
+    "days": 5
+   },
+   {
+    "ticker": "MSTR",
+    "name": "MicroStrategy",
+    "mentions": 418,
+    "upvotes": 1895,
+    "days": 5
+   },
+   {
+    "ticker": "SNDK",
+    "name": "Sandisk",
+    "mentions": 345,
+    "upvotes": 883,
+    "days": 5
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "mentions": 322,
+    "upvotes": 913,
+    "days": 5
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "mentions": 273,
+    "upvotes": 764,
+    "days": 5
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet (Google)",
+    "mentions": 272,
+    "upvotes": 653,
+    "days": 5
+   },
+   {
+    "ticker": "DTE",
+    "name": "DTE Energy",
+    "mentions": 243,
+    "upvotes": 2284,
+    "days": 5
+   }
+  ],
+  "dividends": []
+ }
+}
