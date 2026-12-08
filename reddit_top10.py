@@ -201,10 +201,10 @@ class RedditRSS:
                     try:
                         entries = ET.fromstring(self.fetch(url)).findall(f"{ATOM}entry")
                         break
-                    except urllib.error.HTTPError as e:
-                        if e.code not in (403, 404) or i == len(urls) - 1:
+                    except (urllib.error.HTTPError, ET.ParseError) as e:
+                        if i == len(urls) - 1 or (isinstance(e, urllib.error.HTTPError) and e.code not in (403, 404)):
                             raise
-                        print(f"[정보] {url} → HTTP {e.code}, 다른 주소로 재시도", file=sys.stderr)
+                        print(f"[정보] {url} → {e}, 다른 주소로 재시도", file=sys.stderr)
             except Exception as e:
                 if page == 0:
                     raise
