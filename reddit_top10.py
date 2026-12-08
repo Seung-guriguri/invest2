@@ -192,9 +192,19 @@ class RedditRSS:
             if page:
                 time.sleep(5)
             query = {"limit": 100, **({"after": after} if after else {})}
-            url = f"https://www.reddit.com{path}/.rss?{urllib.parse.urlencode(query)}"
+            qs = urllib.parse.urlencode(query)
+            # 일부 환경에서 www 주소가 404/403이면 다른 호스트·주소 형태로 재시도
+            urls = [f"https://www.reddit.com{path}/.rss?{qs}", f"https://old.reddit.com{path}/.rss?{qs}",
+                    f"https://www.reddit.com{path}.rss?{qs}"]
             try:
-                entries = ET.fromstring(self.fetch(url)).findall(f"{ATOM}entry")
+                for i, url in enumerate(urls):
+                    try:
+                        entries = ET.fromstring(self.fetch(url)).findall(f"{ATOM}entry")
+                        break
+                    except urllib.error.HTTPError as e:
+                        if e.code not in (403, 404) or i == len(urls) - 1:
+                            raise
+                        print(f"[정보] {url} → HTTP {e.code}, 다른 주소로 재시도", file=sys.stderr)
             except Exception as e:
                 if page == 0:
                     raise
