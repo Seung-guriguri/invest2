@@ -50,8 +50,18 @@ def tg(token, method, **params):
     data = json.dumps(params).encode()
     req = urllib.request.Request(API.format(token=token, method=method), data=data,
                                  headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        result = json.load(resp)
+    for attempt in range(4):  # 연결 끊김·일시 오류는 재시도 (getUpdates 확인 후 실패하면 메시지가 유실되므로)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                result = json.load(resp)
+            break
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 3:
+                raise
+        except (urllib.error.URLError, ConnectionError, TimeoutError):
+            if attempt == 3:
+                raise
+        time.sleep(2 * 2 ** attempt)
     if not result.get("ok"):
         raise RuntimeError(f"Telegram {method} 실패: {result}")
     return result["result"]
