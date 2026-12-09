@@ -1,6 +1,6 @@
 """서브레딧별로 가장 많이 언급된 미국 상장 종목 순위를 텔레그램으로 전송한다.
 
-기본: r/wallstreetbets Top 10 + r/dividends(배당주) Top 5
+기본: r/wallstreetbets Top 10 (r/dividends 는 레딧이 서버 접속을 막아 제외)
 
 데이터 출처:
   1) ApeWisdom (https://apewisdom.io) — 서브레딧별 최근 24시간 티커 언급 수
@@ -48,7 +48,7 @@ BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
 USER_AGENT = "Mozilla/5.0 (compatible; invest2-reddit-top10/1.0)"
 KST = timezone(timedelta(hours=9))
-DEFAULT_SOURCES = "wallstreetbets:10,dividends:5"
+DEFAULT_SOURCES = "wallstreetbets:10"
 # 전일 대비 언급 급증 — 해당 서브레딧: (오늘 최소 언급 수, 최소 증가 배수)
 SURGE_RULES = {"wallstreetbets": (20, 2.0)}
 SURGE_LIMIT = 5

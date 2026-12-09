@@ -1,7 +1,7 @@
 # invest2
 
 Reddit에서 가장 많이 언급된 미국 상장 종목을 서브레딧별로 텔레그램에 보내는 스크립트입니다.
-기본: **r/wallstreetbets Top 10** + **r/dividends(배당주) Top 5** + **StockTwits 트렌딩 Top 5**
+기본: **r/wallstreetbets Top 10** + **StockTwits 트렌딩 Top 5**
 - r/wallstreetbets: [ApeWisdom](https://apewisdom.io)의 최근 24시간 언급 집계 (전일 대비 순위·언급 변화 포함)
   + **🚀 언급 급증 Top 5**: 상위 300개 중 오늘 20회 이상 & 전일 대비 2배 이상(또는 신규)인 종목을 증가량 순으로. 기준은 `SURGE_RULES`에서 조정.
 - r/dividends: ApeWisdom에 데이터가 없으면 Reddit RSS로 최근 24시간 글/댓글을 직접 모아 미국 상장 티커 언급을 셉니다.
