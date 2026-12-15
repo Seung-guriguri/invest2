@@ -1,0 +1,458 @@
+{
+ "filing_days": [
+  "2026-12-14"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "LOGC",
+   "issuer": "ContextLogic Holdings Inc.",
+   "issuer_cik": "2064307",
+   "score": 14,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 0,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 2287368,
+   "market_cap": 658853510,
+   "avg_price": 14.6889,
+   "price_at_run": 14.4,
+   "drawdown_52w": 0.05840116837030118,
+   "holding_increase": "new",
+   "cluster_size": 2,
+   "tx_date": "2026-12-10",
+   "filed": "2026-12-14",
+   "insiders": [
+    {
+     "name": "Ward Mark Joseph",
+     "roles": [
+      "이사"
+     ],
+     "value": 261742
+    },
+    {
+     "name": "LEVY PAUL S",
+     "roles": [
+      "이사"
+     ],
+     "value": 2025626
+    }
+   ]
+  },
+  {
+   "symbol": "MTDR",
+   "issuer": "Matador Resources Co",
+   "issuer_cik": "1520006",
+   "score": 10,
+   "breakdown": {
+    "amount": 2,
+    "role": 2,
+    "cap": 1,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 641640,
+   "market_cap": 5269180217,
+   "avg_price": 44.251,
+   "price_at_run": 42.58,
+   "drawdown_52w": 0.33795576141177386,
+   "holding_increase": 0.1256,
+   "cluster_size": 3,
+   "tx_date": "2026-12-10",
+   "filed": "2026-12-14",
+   "insiders": [
+    {
+     "name": "Foran Joseph Wm",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 641640
+    }
+   ]
+  },
+  {
+   "symbol": "GEVO",
+   "issuer": "Gevo, Inc.",
+   "issuer_cik": "1392380",
+   "score": 10,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 112470,
+   "market_cap": 356221786,
+   "avg_price": 1.4996,
+   "price_at_run": 1.44,
+   "drawdown_52w": 0.4950841799480665,
+   "holding_increase": 1.1984,
+   "cluster_size": 1,
+   "tx_date": "2026-12-11",
+   "filed": "2026-12-14",
+   "insiders": [
+    {
+     "name": "Werpy Todd Allen",
+     "roles": [
+      "이사"
+     ],
+     "value": 112470
+    }
+   ]
+  },
+  {
+   "symbol": "ARAY",
+   "issuer": "ACCURAY INC",
+   "issuer_cik": "1138723",
+   "score": 10,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 100575,
+   "market_cap": 448203581,
+   "avg_price": 4.023,
+   "price_at_run": 3.73,
+   "drawdown_52w": 0.9109955767235617,
+   "holding_increase": 1.3808,
+   "cluster_size": 1,
+   "tx_date": "2026-12-10",
+   "filed": "2026-12-14",
+   "insiders": [
+    {
+     "name": "WHITTERS JOSEPH E",
+     "roles": [
+      "이사"
+     ],
+     "value": 100575
+    }
+   ]
+  },
+  {
+   "symbol": "LRN",
+   "issuer": "Stride, Inc.",
+   "issuer_cik": "1157408",
+   "score": 9,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 1,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 614550,
+   "market_cap": 3355498469,
+   "avg_price": 81.94,
+   "price_at_run": 79.8,
+   "drawdown_52w": 0.20960739416174323,
+   "holding_increase": 0.282,
+   "cluster_size": 2,
+   "tx_date": "2026-12-10",
+   "filed": "2026-12-14",
+   "insiders": [
+    {
+     "name": "Shepherd Brian A.",
+     "roles": [
+      "이사"
+     ],
+     "value": 614550
+    }
+   ]
+  },
+  {
+   "symbol": "BBDC",
+   "issuer": "Barings BDC, Inc.",
+   "issuer_cik": "1379785",
+   "score": 9,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 0,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 248107,
+   "market_cap": 843937485,
+   "avg_price": 7.85,
+   "price_at_run": 8.06,
+   "drawdown_52w": 0.1771488436698868,
+   "holding_increase": 2.1276,
+   "cluster_size": 1,
+   "tx_date": "2026-12-11",
+   "filed": "2026-12-14",
+   "insiders": [
+    {
+     "name": "Mulhern Mark F",
+     "roles": [
+      "이사"
+     ],
+     "value": 248107
+    }
+   ]
+  },
+  {
+   "symbol": "UPST",
+   "issuer": "Upstart Holdings, Inc.",
+   "issuer_cik": "1647639",
+   "score": 9,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 2
+   },
+   "sent": true,
+   "total_value": 164680,
+   "market_cap": 1593418480,
+   "avg_price": 16.468,
+   "price_at_run": 16.11,
+   "drawdown_52w": 0.6839155377676274,
+   "holding_increase": 0.8778,
+   "cluster_size": 1,
+   "tx_date": "2026-12-10",
+   "filed": "2026-12-14",
+   "insiders": [
+    {
+     "name": "Bernard Peter J",
+     "roles": [
+      "이사"
+     ],
+     "value": 164680
+    }
+   ]
+  },
+  {
+   "symbol": "CECO",
+   "issuer": "CECO ENVIRONMENTAL CORP",
+   "issuer_cik": "3197",
+   "score": 8,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 1,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 546826,
+   "market_cap": 3060340988,
+   "avg_price": 54.6826,
+   "price_at_run": 52.2,
+   "drawdown_52w": 0.45987158085896107,
+   "holding_increase": 0.0295,
+   "cluster_size": 2,
+   "tx_date": "2026-12-10",
+   "filed": "2026-12-14",
+   "insiders": [
+    {
+     "name": "WALLMAN RICHARD F",
+     "roles": [
+      "이사"
+     ],
+     "value": 546826
+    }
+   ]
+  },
+  {
+   "symbol": "SKYD",
+   "issuer": "Skydance Corp",
+   "issuer_cik": "2041610",
+   "score": 6,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 4161592,
+   "market_cap": 8294702402,
+   "avg_price": 6.9605,
+   "price_at_run": 7.74,
+   "drawdown_52w": 0.5450653651484899,
+   "holding_increase": 0.0014,
+   "cluster_size": 1,
+   "tx_date": "2026-12-10",
+   "filed": "2026-12-14",
+   "insiders": [
+    {
+     "name": "Cardinale Gerald J.",
+     "roles": [
+      "이사"
+     ],
+     "value": 4161592
+    }
+   ]
+  },
+  {
+   "symbol": "MCB",
+   "issuer": "Metropolitan Bank Holding Corp.",
+   "issuer_cik": "1476034",
+   "score": 6,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 0,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 164383,
+   "market_cap": 969773930,
+   "avg_price": 82.1915,
+   "price_at_run": 79.45,
+   "drawdown_52w": 0.19454053105126135,
+   "holding_increase": 0.0702,
+   "cluster_size": 1,
+   "tx_date": "2026-12-11",
+   "filed": "2026-12-14",
+   "insiders": [
+    {
+     "name": "Wolf George J Jr",
+     "roles": [
+      "이사"
+     ],
+     "value": 164383
+    }
+   ]
+  },
+  {
+   "symbol": "LKFN",
+   "issuer": "LAKELAND FINANCIAL CORP",
+   "issuer_cik": "721994",
+   "score": 5,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 542897,
+   "market_cap": 1307431870,
+   "avg_price": 54.2897,
+   "price_at_run": 52.93,
+   "drawdown_52w": 0.1589512403822947,
+   "holding_increase": 0.0472,
+   "cluster_size": 1,
+   "tx_date": "2026-12-11",
+   "filed": "2026-12-14",
+   "insiders": [
+    {
+     "name": "WELCH M SCOTT",
+     "roles": [
+      "이사"
+     ],
+     "value": 542897
+    }
+   ]
+  },
+  {
+   "symbol": "CSANY",
+   "issuer": "Cosan S.A.",
+   "issuer_cik": "1430162",
+   "score": 4,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 0,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 502400,
+   "market_cap": 17373580682,
+   "avg_price": 3.14,
+   "price_at_run": 2.19,
+   "drawdown_52w": 0.4211981770318316,
+   "holding_increase": 0.0664,
+   "cluster_size": 1,
+   "tx_date": "2026-12-10",
+   "filed": "2026-12-14",
+   "insiders": [
+    {
+     "name": "Cordes Burkhard Otto",
+     "roles": [
+      "이사"
+     ],
+     "value": 502400
+    }
+   ]
+  },
+  {
+   "symbol": "NWFL",
+   "issuer": "NORWOOD FINANCIAL CORP",
+   "issuer_cik": "1013272",
+   "score": 4,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 127372,
+   "market_cap": 338373680,
+   "avg_price": 31.843,
+   "price_at_run": 31.0,
+   "drawdown_52w": 0.15647662251655636,
+   "holding_increase": 0.0777,
+   "cluster_size": 1,
+   "tx_date": "2026-12-11",
+   "filed": "2026-12-14",
+   "insiders": [
+    {
+     "name": "Carroll Joseph W",
+     "roles": [
+      "이사"
+     ],
+     "value": 127372
+    }
+   ]
+  }
+ ]
+}
