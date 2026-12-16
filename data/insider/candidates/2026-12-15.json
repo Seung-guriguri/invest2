@@ -1,0 +1,348 @@
+{
+ "filing_days": [
+  "2026-12-15"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "FLG",
+   "issuer": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
+   "issuer_cik": "910073",
+   "score": 12,
+   "breakdown": {
+    "amount": 4,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 50081935,
+   "market_cap": 3647751781,
+   "avg_price": 9.1893,
+   "price_at_run": 9.16,
+   "drawdown_52w": 0.4048350957706758,
+   "holding_increase": "new",
+   "cluster_size": 1,
+   "tx_date": "2026-12-11",
+   "filed": "2026-12-15",
+   "insiders": [
+    {
+     "name": "Liberty 77 Capital L.P.",
+     "roles": [
+      "이사"
+     ],
+     "value": 50081935
+    }
+   ]
+  },
+  {
+   "symbol": "EQBK",
+   "issuer": "EQUITY BANCSHARES INC",
+   "issuer_cik": "1227500",
+   "score": 10,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 200196,
+   "market_cap": 855320561,
+   "avg_price": 43.9991,
+   "price_at_run": 41.5,
+   "drawdown_52w": 0.15823377666365246,
+   "holding_increase": 2.1747,
+   "cluster_size": 2,
+   "tx_date": "2026-12-15",
+   "filed": "2026-12-15",
+   "insiders": [
+    {
+     "name": "Schlehuber Lisa Ann",
+     "roles": [
+      "이사"
+     ],
+     "value": 200196
+    }
+   ]
+  },
+  {
+   "symbol": "CAPL",
+   "issuer": "CrossAmerica Partners LP",
+   "issuer_cik": "1538849",
+   "score": 10,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 190073,
+   "market_cap": 611917278,
+   "avg_price": 15.68,
+   "price_at_run": 16.03,
+   "drawdown_52w": 0.3633779726238544,
+   "holding_increase": 0.0065,
+   "cluster_size": 3,
+   "tx_date": "2026-12-14",
+   "filed": "2026-12-15",
+   "insiders": [
+    {
+     "name": "Topper Joseph V. Jr.",
+     "roles": [
+      "이사"
+     ],
+     "value": 190073
+    }
+   ]
+  },
+  {
+   "symbol": "TFIN",
+   "issuer": "Triumph Financial, Inc.",
+   "issuer_cik": "1539638",
+   "score": 9,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 1497300,
+   "market_cap": 1127659981,
+   "avg_price": 49.91,
+   "price_at_run": 47.14,
+   "drawdown_52w": 0.4024185583567862,
+   "holding_increase": 0.088,
+   "cluster_size": 1,
+   "tx_date": "2026-12-11",
+   "filed": "2026-12-15",
+   "insiders": [
+    {
+     "name": "Sepulveda Carlos M",
+     "roles": [
+      "이사"
+     ],
+     "value": 1497300
+    }
+   ]
+  },
+  {
+   "symbol": "ILPT",
+   "issuer": "Industrial Logistics Properties Trust",
+   "issuer_cik": "1717307",
+   "score": 9,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 887014,
+   "market_cap": 397208182,
+   "avg_price": 5.9134,
+   "price_at_run": 5.93,
+   "drawdown_52w": 0.3729133218138918,
+   "holding_increase": 0.1519,
+   "cluster_size": 1,
+   "tx_date": "2026-12-11",
+   "filed": "2026-12-15",
+   "insiders": [
+    {
+     "name": "PORTNOY ADAM D.",
+     "roles": [
+      "이사"
+     ],
+     "value": 887014
+    }
+   ]
+  },
+  {
+   "symbol": "CHMG",
+   "issuer": "CHEMUNG FINANCIAL CORP",
+   "issuer_cik": "763563",
+   "score": 9,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 423132,
+   "market_cap": 335089603,
+   "avg_price": 71.1386,
+   "price_at_run": 69.48,
+   "drawdown_52w": 0.20373177841928236,
+   "holding_increase": 0.1782,
+   "cluster_size": 1,
+   "tx_date": "2026-12-14",
+   "filed": "2026-12-15",
+   "insiders": [
+    {
+     "name": "STREETER JEFFREY B",
+     "roles": [
+      "이사"
+     ],
+     "value": 423132
+    }
+   ]
+  },
+  {
+   "symbol": "GEV",
+   "issuer": "GE Vernova Inc.",
+   "issuer_cik": "1996810",
+   "score": 8,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 0,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 1043096,
+   "market_cap": 186904356927,
+   "avg_price": 695.3972,
+   "price_at_run": 706.16,
+   "drawdown_52w": 0.41853501507582824,
+   "holding_increase": 0.2756,
+   "cluster_size": 1,
+   "tx_date": "2026-12-11",
+   "filed": "2026-12-15",
+   "insiders": [
+    {
+     "name": "ANGEL STEPHEN F",
+     "roles": [
+      "이사"
+     ],
+     "value": 1043096
+    }
+   ]
+  },
+  {
+   "symbol": "LMND",
+   "issuer": "Lemonade, Inc.",
+   "issuer_cik": "1691421",
+   "score": 8,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 1010240,
+   "market_cap": 2946201101,
+   "avg_price": 36.08,
+   "price_at_run": 37.81,
+   "drawdown_52w": 0.6388388443552371,
+   "holding_increase": 0.0063,
+   "cluster_size": 1,
+   "tx_date": "2026-12-14",
+   "filed": "2026-12-15",
+   "insiders": [
+    {
+     "name": "Wininger Shai",
+     "roles": [
+      "이사"
+     ],
+     "value": 1010240
+    }
+   ]
+  },
+  {
+   "symbol": "COFS",
+   "issuer": "CHOICEONE FINANCIAL SERVICES INC",
+   "issuer_cik": "803164",
+   "score": 7,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 160654,
+   "market_cap": 466523365,
+   "avg_price": 32.1307,
+   "price_at_run": 31.26,
+   "drawdown_52w": 0.17380456404552125,
+   "holding_increase": 0.0275,
+   "cluster_size": 2,
+   "tx_date": "2026-12-11",
+   "filed": "2026-12-15",
+   "insiders": [
+    {
+     "name": "Burrough Eric E",
+     "roles": [
+      "이사"
+     ],
+     "value": 160654
+    }
+   ]
+  },
+  {
+   "symbol": "NTB",
+   "issuer": "Bank of N.T. Butterfield & Son Ltd",
+   "issuer_cik": "1653242",
+   "score": 4,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 102000,
+   "market_cap": 2010196644,
+   "avg_price": 51.0,
+   "price_at_run": 50.32,
+   "drawdown_52w": 0.2052360689534639,
+   "holding_increase": 0.0078,
+   "cluster_size": 1,
+   "tx_date": "2026-12-14",
+   "filed": "2026-12-15",
+   "insiders": [
+    {
+     "name": "Lynch Mark T",
+     "roles": [
+      "이사"
+     ],
+     "value": 102000
+    }
+   ]
+  }
+ ]
+}
