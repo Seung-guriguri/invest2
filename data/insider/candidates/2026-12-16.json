@@ -1,0 +1,624 @@
+{
+ "filing_days": [
+  "2026-12-16"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "CLF",
+   "issuer": "CLEVELAND-CLIFFS INC.",
+   "issuer_cik": "764065",
+   "score": 13,
+   "breakdown": {
+    "amount": 2,
+    "role": 3,
+    "cap": 1,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 510875,
+   "market_cap": 6116670836,
+   "avg_price": 10.2175,
+   "price_at_run": 10.72,
+   "drawdown_52w": 0.3343648373889032,
+   "holding_increase": 0.1757,
+   "cluster_size": 3,
+   "tx_date": "2026-12-15",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "Goncalves Celso L Jr",
+     "roles": [
+      "CFO",
+      "이사"
+     ],
+     "value": 510875
+    }
+   ]
+  },
+  {
+   "symbol": "BRSL",
+   "issuer": "Brightstar Lottery PLC",
+   "issuer_cik": "1619762",
+   "score": 12,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 3943800,
+   "market_cap": 1629345612,
+   "avg_price": 8.764,
+   "price_at_run": 8.72,
+   "drawdown_52w": 0.46593540027472335,
+   "holding_increase": 7.2364,
+   "cluster_size": 1,
+   "tx_date": "2026-12-15",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "Drago Enrico",
+     "roles": [
+      "이사"
+     ],
+     "value": 3943800
+    }
+   ]
+  },
+  {
+   "symbol": "TMC",
+   "issuer": "TMC the metals Co Inc.",
+   "issuer_cik": "1798562",
+   "score": 12,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 1894700,
+   "market_cap": 851692641,
+   "avg_price": 1.8947,
+   "price_at_run": 1.93,
+   "drawdown_52w": 0.8114726403939044,
+   "holding_increase": 0.0903,
+   "cluster_size": 2,
+   "tx_date": "2026-12-16",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "Hess Michael Bernard",
+     "roles": [
+      "이사"
+     ],
+     "value": 1894700
+    }
+   ]
+  },
+  {
+   "symbol": "TFIN",
+   "issuer": "Triumph Financial, Inc.",
+   "issuer_cik": "1539638",
+   "score": 12,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 702288,
+   "market_cap": 1187463756,
+   "avg_price": 48.77,
+   "price_at_run": 49.64,
+   "drawdown_52w": 0.41606798419275615,
+   "holding_increase": 0.1154,
+   "cluster_size": 2,
+   "tx_date": "2026-12-14",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "Anderson Charles Albert",
+     "roles": [
+      "이사"
+     ],
+     "value": 702288
+    }
+   ]
+  },
+  {
+   "symbol": "INTR",
+   "issuer": "Inter & Co, Inc.",
+   "issuer_cik": "1864163",
+   "score": 12,
+   "breakdown": {
+    "amount": 1,
+    "role": 3,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 150819,
+   "market_cap": 875238456,
+   "avg_price": 3.9753,
+   "price_at_run": 3.83,
+   "drawdown_52w": 0.6162837710677112,
+   "holding_increase": "new",
+   "cluster_size": 1,
+   "tx_date": "2026-12-14",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "Horacio Stel Santiago",
+     "roles": [
+      "CFO"
+     ],
+     "value": 150819
+    }
+   ]
+  },
+  {
+   "symbol": "CAPL",
+   "issuer": "CrossAmerica Partners LP",
+   "issuer_cik": "1538849",
+   "score": 11,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 290298,
+   "market_cap": 640928951,
+   "avg_price": 15.736,
+   "price_at_run": 16.79,
+   "drawdown_52w": 0.36110354783425136,
+   "holding_increase": 0.0099,
+   "cluster_size": 3,
+   "tx_date": "2026-12-15",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "Topper Joseph V. Jr.",
+     "roles": [
+      "이사"
+     ],
+     "value": 290298
+    }
+   ]
+  },
+  {
+   "symbol": "ABSI",
+   "issuer": "Absci Corp",
+   "issuer_cik": "1672688",
+   "score": 10,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 2
+   },
+   "sent": true,
+   "total_value": 356500,
+   "market_cap": 1359509525,
+   "avg_price": 7.13,
+   "price_at_run": 7.87,
+   "drawdown_52w": 0.43164607758963436,
+   "holding_increase": 0.681,
+   "cluster_size": 1,
+   "tx_date": "2026-12-16",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "VAN HOUTEN FRANS",
+     "roles": [
+      "이사"
+     ],
+     "value": 356500
+    }
+   ]
+  },
+  {
+   "symbol": "CE",
+   "issuer": "Celanese Corp",
+   "issuer_cik": "1306830",
+   "score": 10,
+   "breakdown": {
+    "amount": 1,
+    "role": 3,
+    "cap": 1,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 124515,
+   "market_cap": 4476814754,
+   "avg_price": 41.505,
+   "price_at_run": 40.79,
+   "drawdown_52w": 0.4129419831462674,
+   "holding_increase": 0.103,
+   "cluster_size": 2,
+   "tx_date": "2026-12-15",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "Kyrish Chuck",
+     "roles": [
+      "CFO"
+     ],
+     "value": 124515
+    }
+   ]
+  },
+  {
+   "symbol": "BUSE",
+   "issuer": "FIRST BUSEY CORP /NV/",
+   "issuer_cik": "314489",
+   "score": 10,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 121000,
+   "market_cap": 1933387998,
+   "avg_price": 24.2,
+   "price_at_run": 24.09,
+   "drawdown_52w": 0.2365930783101975,
+   "holding_increase": 0.055,
+   "cluster_size": 2,
+   "tx_date": "2026-12-15",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "Jensen Karen M",
+     "roles": [
+      "이사"
+     ],
+     "value": 121000
+    }
+   ]
+  },
+  {
+   "symbol": "APA",
+   "issuer": "APA Corp",
+   "issuer_cik": "1841666",
+   "score": 8,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 0,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 1142700,
+   "market_cap": 12775515990,
+   "avg_price": 38.09,
+   "price_at_run": 38.05,
+   "drawdown_52w": 0.28077793318603717,
+   "holding_increase": 0.1214,
+   "cluster_size": 1,
+   "tx_date": "2026-12-16",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "Joung Chansoo",
+     "roles": [
+      "이사"
+     ],
+     "value": 1142700
+    }
+   ]
+  },
+  {
+   "symbol": "LOGC",
+   "issuer": "ContextLogic Holdings Inc.",
+   "issuer_cik": "2064307",
+   "score": 8,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 967809,
+   "market_cap": 685390666,
+   "avg_price": 14.7886,
+   "price_at_run": 14.98,
+   "drawdown_52w": 0.052013911955893555,
+   "holding_increase": 0.0843,
+   "cluster_size": 2,
+   "tx_date": "2026-12-14",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "LEVY PAUL S",
+     "roles": [
+      "이사"
+     ],
+     "value": 967809
+    }
+   ]
+  },
+  {
+   "symbol": "KDP",
+   "issuer": "Keurig Dr Pepper Inc.",
+   "issuer_cik": "1418135",
+   "score": 8,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 0,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 0,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 323300,
+   "market_cap": 43999460156,
+   "avg_price": 32.33,
+   "price_at_run": 32.33,
+   "drawdown_52w": 0.15565423800004263,
+   "holding_increase": "new",
+   "cluster_size": 1,
+   "tx_date": "2026-12-15",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "Newlands William A",
+     "roles": [
+      "이사"
+     ],
+     "value": 323300
+    }
+   ]
+  },
+  {
+   "symbol": "ATEC",
+   "issuer": "Alphatec Holdings, Inc.",
+   "issuer_cik": "1350653",
+   "score": 8,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 255850,
+   "market_cap": 1154240291,
+   "avg_price": 7.31,
+   "price_at_run": 7.44,
+   "drawdown_52w": 0.6861313991994542,
+   "holding_increase": 0.0032,
+   "cluster_size": 1,
+   "tx_date": "2026-12-15",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "Pelizzon David R",
+     "roles": [
+      "이사"
+     ],
+     "value": 255850
+    }
+   ]
+  },
+  {
+   "symbol": "MTDR",
+   "issuer": "Matador Resources Co",
+   "issuer_cik": "1520006",
+   "score": 8,
+   "breakdown": {
+    "amount": 1,
+    "role": 2,
+    "cap": 1,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 190475,
+   "market_cap": 5203593897,
+   "avg_price": 42.3278,
+   "price_at_run": 42.05,
+   "drawdown_52w": 0.366729801063996,
+   "holding_increase": 0.0359,
+   "cluster_size": 5,
+   "tx_date": "2026-12-14",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "Foran Joseph Wm",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 190475
+    }
+   ]
+  },
+  {
+   "symbol": "TEN",
+   "issuer": "TSAKOS ENERGY NAVIGATION LTD",
+   "issuer_cik": "1166663",
+   "score": 7,
+   "breakdown": {
+    "amount": 2,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 425808,
+   "market_cap": 1281929508,
+   "avg_price": 42.5808,
+   "price_at_run": 42.55,
+   "drawdown_52w": 0.2494130029333428,
+   "holding_increase": 0.002,
+   "cluster_size": 1,
+   "tx_date": "2026-12-14",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "TSAKOS NIKOLAOS",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 425808
+    }
+   ]
+  },
+  {
+   "symbol": "SSB",
+   "issuer": "SouthState Bank Corp",
+   "issuer_cik": "764038",
+   "score": 7,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 300320,
+   "market_cap": 8247834271,
+   "avg_price": 85.8057,
+   "price_at_run": 85.31,
+   "drawdown_52w": 0.235243167383539,
+   "holding_increase": 0.0839,
+   "cluster_size": 1,
+   "tx_date": "2026-12-15",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "SMITH G STACY",
+     "roles": [
+      "이사"
+     ],
+     "value": 300320
+    }
+   ]
+  },
+  {
+   "symbol": "NTRS",
+   "issuer": "NORTHERN TRUST CORP",
+   "issuer_cik": "73124",
+   "score": 6,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 0,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 503396,
+   "market_cap": 27328865747,
+   "avg_price": 155.85,
+   "price_at_run": 150.89,
+   "drawdown_52w": 0.2039534121374167,
+   "holding_increase": 0.003,
+   "cluster_size": 1,
+   "tx_date": "2026-12-14",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "SMITH DAVID BYRON JR",
+     "roles": [
+      "이사"
+     ],
+     "value": 503396
+    }
+   ]
+  },
+  {
+   "symbol": "OPEN",
+   "issuer": "Opendoor Technologies Inc.",
+   "issuer_cik": "1801169",
+   "score": 6,
+   "breakdown": {
+    "amount": 1,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 203219,
+   "market_cap": 851540706,
+   "avg_price": 0.884,
+   "price_at_run": 0.9154,
+   "drawdown_52w": 0.8883838394590451,
+   "holding_increase": 0.0028,
+   "cluster_size": 1,
+   "tx_date": "2026-12-15",
+   "filed": "2026-12-16",
+   "insiders": [
+    {
+     "name": "Nejatian Kasra",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 203219
+    }
+   ]
+  }
+ ]
+}
