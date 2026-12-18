@@ -1,0 +1,393 @@
+{
+ "filing_days": [
+  "2026-12-17"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "XPRO",
+   "issuer": "Expro Ltd",
+   "issuer_cik": "2126198",
+   "score": 13,
+   "breakdown": {
+    "amount": 2,
+    "role": 2,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 359714,
+   "market_cap": 1131346162,
+   "avg_price": 10.2777,
+   "price_at_run": 10.12,
+   "drawdown_52w": 0.4655368442130676,
+   "holding_increase": 0.1051,
+   "cluster_size": 2,
+   "tx_date": "2026-12-17",
+   "filed": "2026-12-17",
+   "insiders": [
+    {
+     "name": "Drummond Robert Wayne Jr",
+     "roles": [
+      "이사"
+     ],
+     "value": 102089
+    },
+    {
+     "name": "Jardon Michael",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 257625
+    }
+   ]
+  },
+  {
+   "symbol": "LIF",
+   "issuer": "Life360, Inc.",
+   "issuer_cik": "1581760",
+   "score": 11,
+   "breakdown": {
+    "amount": 2,
+    "role": 2,
+    "cap": 1,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 515700,
+   "market_cap": 3094438862,
+   "avg_price": 34.38,
+   "price_at_run": 37.85,
+   "drawdown_52w": 0.5175414121616999,
+   "holding_increase": 0.0543,
+   "cluster_size": 2,
+   "tx_date": "2026-12-16",
+   "filed": "2026-12-17",
+   "insiders": [
+    {
+     "name": "Antonoff Lauren",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 515700
+    }
+   ]
+  },
+  {
+   "symbol": "LYCA",
+   "issuer": "Lycia Therapeutics, Inc.",
+   "issuer_cik": "1806540",
+   "score": 9,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 0,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 503962,
+   "market_cap": 2656102738,
+   "avg_price": 44.5,
+   "price_at_run": 46.03,
+   "drawdown_52w": 0.13187667855801466,
+   "holding_increase": "new",
+   "cluster_size": 1,
+   "tx_date": "2026-12-15",
+   "filed": "2026-12-17",
+   "insiders": [
+    {
+     "name": "Burroughs Amy L.",
+     "roles": [
+      "이사"
+     ],
+     "value": 503962
+    }
+   ]
+  },
+  {
+   "symbol": "USAR",
+   "issuer": "USA Rare Earth, Inc.",
+   "issuer_cik": "1970622",
+   "score": 8,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 2796000,
+   "market_cap": 656560877,
+   "avg_price": 4.66,
+   "price_at_run": 4.95,
+   "drawdown_52w": 0.857926825963621,
+   "holding_increase": 0.272,
+   "cluster_size": 1,
+   "tx_date": "2026-12-16",
+   "filed": "2026-12-17",
+   "insiders": [
+    {
+     "name": "BLITZER MICHAEL",
+     "roles": [
+      "이사"
+     ],
+     "value": 2796000
+    }
+   ]
+  },
+  {
+   "symbol": "CMCL",
+   "issuer": "Caledonia Mining Corp Plc",
+   "issuer_cik": "766011",
+   "score": 8,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 249998,
+   "market_cap": 353084499,
+   "avg_price": 17.2484,
+   "price_at_run": 18.29,
+   "drawdown_52w": 0.49269411764705884,
+   "holding_increase": 0.0059,
+   "cluster_size": 3,
+   "tx_date": "2026-12-16",
+   "filed": "2026-12-17",
+   "insiders": [
+    {
+     "name": "Gapare Victor",
+     "roles": [
+      "이사"
+     ],
+     "value": 249998
+    }
+   ]
+  },
+  {
+   "symbol": "ABSI",
+   "issuer": "Absci Corp",
+   "issuer_cik": "1672688",
+   "score": 8,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 150833,
+   "market_cap": 1533982793,
+   "avg_price": 7.2,
+   "price_at_run": 8.88,
+   "drawdown_52w": 0.42606616530790553,
+   "holding_increase": 0.0864,
+   "cluster_size": 2,
+   "tx_date": "2026-12-16",
+   "filed": "2026-12-17",
+   "insiders": [
+    {
+     "name": "Pangalos Menelas N",
+     "roles": [
+      "이사"
+     ],
+     "value": 150833
+    }
+   ]
+  },
+  {
+   "symbol": "IE",
+   "issuer": "Ivanhoe Electric Inc.",
+   "issuer_cik": "1879016",
+   "score": 8,
+   "breakdown": {
+    "amount": 1,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 150317,
+   "market_cap": 903486958,
+   "avg_price": 5.5673,
+   "price_at_run": 5.66,
+   "drawdown_52w": 0.7416566033828135,
+   "holding_increase": 0.0402,
+   "cluster_size": 1,
+   "tx_date": "2026-12-17",
+   "filed": "2026-12-17",
+   "insiders": [
+    {
+     "name": "Melvin Joseph Taylor",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 150317
+    }
+   ]
+  },
+  {
+   "symbol": "JMIA",
+   "issuer": "Jumia Technologies AG",
+   "issuer_cik": "1756708",
+   "score": 7,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 1312110,
+   "market_cap": 1089903012,
+   "avg_price": 4.3737,
+   "price_at_run": 4.4,
+   "drawdown_52w": 0.7028736466943815,
+   "holding_increase": 0.0229,
+   "cluster_size": 1,
+   "tx_date": "2026-12-15",
+   "filed": "2026-12-17",
+   "insiders": [
+    {
+     "name": "Hiridjee Hassanein Shahreza",
+     "roles": [
+      "이사"
+     ],
+     "value": 1312110
+    }
+   ]
+  },
+  {
+   "symbol": "TEN",
+   "issuer": "TSAKOS ENERGY NAVIGATION LTD",
+   "issuer_cik": "1166663",
+   "score": 7,
+   "breakdown": {
+    "amount": 2,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 414621,
+   "market_cap": 1336159193,
+   "avg_price": 41.4621,
+   "price_at_run": 44.35,
+   "drawdown_52w": 0.2691327281056852,
+   "holding_increase": 0.002,
+   "cluster_size": 1,
+   "tx_date": "2026-12-15",
+   "filed": "2026-12-17",
+   "insiders": [
+    {
+     "name": "TSAKOS NIKOLAOS",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 414621
+    }
+   ]
+  },
+  {
+   "symbol": "LKFN",
+   "issuer": "LAKELAND FINANCIAL CORP",
+   "issuer_cik": "721994",
+   "score": 6,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 1
+   },
+   "sent": false,
+   "total_value": 519600,
+   "market_cap": 1290141064,
+   "avg_price": 51.96,
+   "price_at_run": 52.23,
+   "drawdown_52w": 0.19504264068992883,
+   "holding_increase": 0.1695,
+   "cluster_size": 1,
+   "tx_date": "2026-12-16",
+   "filed": "2026-12-17",
+   "insiders": [
+    {
+     "name": "WELCH M SCOTT",
+     "roles": [
+      "이사"
+     ],
+     "value": 519600
+    }
+   ]
+  },
+  {
+   "symbol": "TFSL",
+   "issuer": "TFS Financial CORP",
+   "issuer_cik": "1381668",
+   "score": 5,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": false,
+   "total_value": 231165,
+   "market_cap": 4001071760,
+   "avg_price": 14.01,
+   "price_at_run": 14.27,
+   "drawdown_52w": 0.28116982224078135,
+   "holding_increase": 0.1733,
+   "cluster_size": 1,
+   "tx_date": "2026-12-15",
+   "filed": "2026-12-17",
+   "insiders": [
+    {
+     "name": "Weir Daniel F",
+     "roles": [
+      "이사"
+     ],
+     "value": 231165
+    }
+   ]
+  }
+ ]
+}
