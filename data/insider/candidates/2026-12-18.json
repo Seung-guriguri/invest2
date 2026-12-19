@@ -1,0 +1,83 @@
+{
+ "filing_days": [
+  "2026-12-18"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "SPTX",
+   "issuer": "Seaport Therapeutics, Inc.",
+   "issuer_cik": "2042347",
+   "score": 14,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 549972,
+   "market_cap": 1108082385,
+   "avg_price": 18.0,
+   "price_at_run": 20.7,
+   "drawdown_52w": 0.21739130434782605,
+   "holding_increase": "new",
+   "cluster_size": 4,
+   "tx_date": "2026-05-04",
+   "filed": "2026-12-18",
+   "insiders": [
+    {
+     "name": "HOMBACH ROBERT J.",
+     "roles": [
+      "이사"
+     ],
+     "value": 249984
+    },
+    {
+     "name": "PETERSON SANDRA E",
+     "roles": [
+      "이사"
+     ],
+     "value": 299988
+    }
+   ]
+  },
+  {
+   "symbol": "IESC",
+   "issuer": "IES Holdings, Inc.",
+   "issuer_cik": "1048268",
+   "score": 7,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 0,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 444950,
+   "market_cap": 14687590608,
+   "avg_price": 177.98,
+   "price_at_run": 184.0,
+   "drawdown_52w": 0.5640469856552323,
+   "holding_increase": 0.1129,
+   "cluster_size": 1,
+   "tx_date": "2026-12-16",
+   "filed": "2026-12-18",
+   "insiders": [
+    {
+     "name": "Fouts John Louis",
+     "roles": [
+      "이사"
+     ],
+     "value": 444950
+    }
+   ]
+  }
+ ]
+}
