@@ -1,0 +1,213 @@
+{
+ "filing_days": [
+  "2026-12-21"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "TROX",
+   "issuer": "Tronox Holdings plc",
+   "issuer_cik": "1530804",
+   "score": 10,
+   "breakdown": {
+    "amount": 2,
+    "role": 3,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 2
+   },
+   "sent": true,
+   "total_value": 296735,
+   "market_cap": 309827044,
+   "avg_price": 1.7455,
+   "price_at_run": 1.94,
+   "drawdown_52w": 0.835174695481619,
+   "holding_increase": 0.5442,
+   "cluster_size": 1,
+   "tx_date": "2026-12-18",
+   "filed": "2026-12-21",
+   "insiders": [
+    {
+     "name": "Srivisal John",
+     "roles": [
+      "CFO"
+     ],
+     "value": 296735
+    }
+   ]
+  },
+  {
+   "symbol": "UTI",
+   "issuer": "UNIVERSAL TECHNICAL INSTITUTE INC",
+   "issuer_cik": "1261654",
+   "score": 9,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 1692004,
+   "market_cap": 1439731618,
+   "avg_price": 25.1925,
+   "price_at_run": 26.13,
+   "drawdown_52w": 0.509300741622025,
+   "holding_increase": 0.0267,
+   "cluster_size": 1,
+   "tx_date": "2026-12-17",
+   "filed": "2026-12-21",
+   "insiders": [
+    {
+     "name": "Coliseum Capital Management, LLC",
+     "roles": [
+      "이사"
+     ],
+     "value": 1692004
+    }
+   ]
+  },
+  {
+   "symbol": "UEC",
+   "issuer": "URANIUM ENERGY CORP",
+   "issuer_cik": "1334933",
+   "score": 9,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 1,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 100122,
+   "market_cap": 2790524678,
+   "avg_price": 5.2696,
+   "price_at_run": 5.63,
+   "drawdown_52w": 0.7409242890625278,
+   "holding_increase": 0.0259,
+   "cluster_size": 4,
+   "tx_date": "2026-12-17",
+   "filed": "2026-12-21",
+   "insiders": [
+    {
+     "name": "Abraham Spencer",
+     "roles": [
+      "이사"
+     ],
+     "value": 100122
+    }
+   ]
+  },
+  {
+   "symbol": "KNOP",
+   "issuer": "KNOT Offshore Partners LP",
+   "issuer_cik": "1564180",
+   "score": 8,
+   "breakdown": {
+    "amount": 4,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 50455300,
+   "market_cap": 403774661,
+   "avg_price": 12.5,
+   "price_at_run": 11.86,
+   "drawdown_52w": -0.04253546610654135,
+   "holding_increase": 0.2471,
+   "cluster_size": 1,
+   "tx_date": "2026-12-21",
+   "filed": "2026-12-21",
+   "insiders": [
+    {
+     "name": "Seglem Trygve",
+     "roles": [
+      "이사"
+     ],
+     "value": 50455300
+    }
+   ]
+  },
+  {
+   "symbol": "MCHP",
+   "issuer": "MICROCHIP TECHNOLOGY INC",
+   "issuer_cik": "827054",
+   "score": 8,
+   "breakdown": {
+    "amount": 3,
+    "role": 2,
+    "cap": 0,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 1977600,
+   "market_cap": 35336440101,
+   "avg_price": 63.7935,
+   "price_at_run": 64.93,
+   "drawdown_52w": 0.3976626741452969,
+   "holding_increase": 0.0033,
+   "cluster_size": 1,
+   "tx_date": "2026-12-18",
+   "filed": "2026-12-21",
+   "insiders": [
+    {
+     "name": "Sanghi Steve",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 1977600
+    }
+   ]
+  },
+  {
+   "symbol": "NOV",
+   "issuer": "NOV Inc.",
+   "issuer_cik": "1021860",
+   "score": 7,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 103860,
+   "market_cap": 6288880341,
+   "avg_price": 17.31,
+   "price_at_run": 17.64,
+   "drawdown_52w": 0.21067032562171917,
+   "holding_increase": 0.1712,
+   "cluster_size": 1,
+   "tx_date": "2026-12-18",
+   "filed": "2026-12-21",
+   "insiders": [
+    {
+     "name": "MELCHER PATRICIA B",
+     "roles": [
+      "이사"
+     ],
+     "value": 103860
+    }
+   ]
+  }
+ ]
+}
