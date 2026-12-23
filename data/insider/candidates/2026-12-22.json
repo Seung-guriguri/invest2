@@ -1,0 +1,219 @@
+{
+ "filing_days": [
+  "2026-12-22"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "XZO",
+   "issuer": "Exzeo Group, Inc.",
+   "issuer_cik": "1873951",
+   "score": 11,
+   "breakdown": {
+    "amount": 2,
+    "role": 3,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 314068,
+   "market_cap": 1259587161,
+   "avg_price": 13.94,
+   "price_at_run": 14.07,
+   "drawdown_52w": 0.43333334212057617,
+   "holding_increase": 0.0326,
+   "cluster_size": 3,
+   "tx_date": "2026-12-18",
+   "filed": "2026-12-22",
+   "insiders": [
+    {
+     "name": "Bulku Suela",
+     "roles": [
+      "CFO"
+     ],
+     "value": 139679
+    },
+    {
+     "name": "Mitchell Kevin Andrew",
+     "roles": [
+      "이사"
+     ],
+     "value": 174389
+    }
+   ]
+  },
+  {
+   "symbol": "BORR",
+   "issuer": "Borr Drilling Ltd",
+   "issuer_cik": "1715497",
+   "score": 10,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 2499250,
+   "market_cap": 1514572016,
+   "avg_price": 4.9985,
+   "price_at_run": 4.93,
+   "drawdown_52w": 0.2489106172178548,
+   "holding_increase": 0.0099,
+   "cluster_size": 4,
+   "tx_date": "2026-12-21",
+   "filed": "2026-12-22",
+   "insiders": [
+    {
+     "name": "Troim Tor Olav",
+     "roles": [
+      "이사"
+     ],
+     "value": 2499250
+    }
+   ]
+  },
+  {
+   "symbol": "DMRA",
+   "issuer": "Damora Therapeutics, Inc.",
+   "issuer_cik": "1800315",
+   "score": 9,
+   "breakdown": {
+    "amount": 4,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 9999990,
+   "market_cap": 2047189818,
+   "avg_price": 30.0,
+   "price_at_run": 33.07,
+   "drawdown_52w": 0.21722115061220792,
+   "holding_increase": 0.0383,
+   "cluster_size": 1,
+   "tx_date": "2026-12-18",
+   "filed": "2026-12-22",
+   "insiders": [
+    {
+     "name": "Fairmount Funds Management LLC",
+     "roles": [
+      "이사"
+     ],
+     "value": 9999990
+    }
+   ]
+  },
+  {
+   "symbol": "NAT",
+   "issuer": "NORDIC AMERICAN TANKERS Ltd",
+   "issuer_cik": "1000177",
+   "score": 7,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 3490000,
+   "market_cap": 1564837400,
+   "avg_price": 6.98,
+   "price_at_run": 7.39,
+   "drawdown_52w": 0.21396397409399592,
+   "holding_increase": 0.0769,
+   "cluster_size": 1,
+   "tx_date": "2026-12-21",
+   "filed": "2026-12-22",
+   "insiders": [
+    {
+     "name": "Hansson Alexander",
+     "roles": [
+      "이사"
+     ],
+     "value": 3490000
+    }
+   ]
+  },
+  {
+   "symbol": "KOD",
+   "issuer": "Kodiak Sciences Inc.",
+   "issuer_cik": "1468748",
+   "score": 6,
+   "breakdown": {
+    "amount": 4,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 163800000,
+   "market_cap": 7207243896,
+   "avg_price": 126.0,
+   "price_at_run": 110.21,
+   "drawdown_52w": 0.13922669902305396,
+   "holding_increase": 0.0639,
+   "cluster_size": 1,
+   "tx_date": "2026-12-18",
+   "filed": "2026-12-22",
+   "insiders": [
+    {
+     "name": "BAKER BROS. ADVISORS LP",
+     "roles": [
+      "이사"
+     ],
+     "value": 163800000
+    }
+   ]
+  },
+  {
+   "symbol": "GBDC",
+   "issuer": "GOLUB CAPITAL BDC, Inc.",
+   "issuer_cik": "1476765",
+   "score": 6,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 0,
+    "holding": 1
+   },
+   "sent": false,
+   "total_value": 171000,
+   "market_cap": 3010504332,
+   "avg_price": 11.4,
+   "price_at_run": 11.65,
+   "drawdown_52w": 0.18513222398081253,
+   "holding_increase": 0.1161,
+   "cluster_size": 1,
+   "tx_date": "2026-12-18",
+   "filed": "2026-12-22",
+   "insiders": [
+    {
+     "name": "Rival Anita J.",
+     "roles": [
+      "이사"
+     ],
+     "value": 171000
+    }
+   ]
+  }
+ ]
+}
