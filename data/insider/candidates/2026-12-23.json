@@ -1,0 +1,124 @@
+{
+ "filing_days": [
+  "2026-12-23"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "PRLD",
+   "issuer": "Prelude Therapeutics Inc",
+   "issuer_cik": "1678660",
+   "score": 14,
+   "breakdown": {
+    "amount": 4,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 16000000,
+   "market_cap": 342702450,
+   "avg_price": 4.0,
+   "price_at_run": 4.28,
+   "drawdown_52w": 0.41434845612274274,
+   "holding_increase": "new",
+   "cluster_size": 2,
+   "tx_date": "2026-12-21",
+   "filed": "2026-12-23",
+   "insiders": [
+    {
+     "name": "Bonita David P",
+     "roles": [
+      "이사"
+     ],
+     "value": 8000000
+    },
+    {
+     "name": "ORBIMED ADVISORS LLC",
+     "roles": [
+      "이사"
+     ],
+     "value": 8000000
+    }
+   ]
+  },
+  {
+   "symbol": "GLNG",
+   "issuer": "GOLAR LNG LTD",
+   "issuer_cik": "1207179",
+   "score": 14,
+   "breakdown": {
+    "amount": 4,
+    "role": 2,
+    "cap": 1,
+    "cluster": 3,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 5197000,
+   "market_cap": 4463121332,
+   "avg_price": 45.1914,
+   "price_at_run": 44.05,
+   "drawdown_52w": 0.21800614108577265,
+   "holding_increase": 0.4688,
+   "cluster_size": 2,
+   "tx_date": "2026-12-22",
+   "filed": "2026-12-23",
+   "insiders": [
+    {
+     "name": "Troim Tor Olav",
+     "roles": [
+      "이사"
+     ],
+     "value": 4522000
+    },
+    {
+     "name": "Staubo Karl Fredrik",
+     "roles": [
+      "CEO"
+     ],
+     "value": 675000
+    }
+   ]
+  },
+  {
+   "symbol": "NXRT",
+   "issuer": "NexPoint Residential Trust, Inc.",
+   "issuer_cik": "1620393",
+   "score": 8,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 270089,
+   "market_cap": 415439959,
+   "avg_price": 14.67,
+   "price_at_run": 16.26,
+   "drawdown_52w": 0.5406293957936317,
+   "holding_increase": 0.0079,
+   "cluster_size": 1,
+   "tx_date": "2026-12-17",
+   "filed": "2026-12-23",
+   "insiders": [
+    {
+     "name": "DONDERO JAMES D",
+     "roles": [
+      "이사"
+     ],
+     "value": 270089
+    }
+   ]
+  }
+ ]
+}
