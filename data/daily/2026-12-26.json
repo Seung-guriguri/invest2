@@ -1,0 +1,607 @@
+{
+ "date": "2026-12-26",
+ "sources": {
+  "wallstreetbets": [
+   {
+    "ticker": "SPY",
+    "name": "SPDR S&amp;P 500 ETF Trust",
+    "mentions": 25,
+    "upvotes": 43
+   },
+   {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "mentions": 19,
+    "upvotes": 59
+   },
+   {
+    "ticker": "AGI",
+    "name": "Alamos Gold",
+    "mentions": 17,
+    "upvotes": 78
+   },
+   {
+    "ticker": "MSTR",
+    "name": "MicroStrategy",
+    "mentions": 14,
+    "upvotes": 26
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "mentions": 13,
+    "upvotes": 434
+   },
+   {
+    "ticker": "IT",
+    "name": "Gartner",
+    "mentions": 13,
+    "upvotes": 84
+   },
+   {
+    "ticker": "SPCX",
+    "name": "SpaceX",
+    "mentions": 10,
+    "upvotes": 25
+   },
+   {
+    "ticker": "GOOG",
+    "name": "Alphabet (Google)",
+    "mentions": 9,
+    "upvotes": 187
+   },
+   {
+    "ticker": "QQQ",
+    "name": "Invesco QQQ ETF",
+    "mentions": 9,
+    "upvotes": 19
+   },
+   {
+    "ticker": "DTE",
+    "name": "DTE Energy",
+    "mentions": 8,
+    "upvotes": 2110
+   },
+   {
+    "ticker": "ET",
+    "name": "Energy Transfer Partners",
+    "mentions": 7,
+    "upvotes": 8
+   },
+   {
+    "ticker": "VOO",
+    "name": "Vanguard S&amp;P 500 ETF",
+    "mentions": 7,
+    "upvotes": 3
+   },
+   {
+    "ticker": "PANW",
+    "name": "Palo Alto Networks",
+    "mentions": 5,
+    "upvotes": 8
+   },
+   {
+    "ticker": "HP",
+    "name": "Helmerich &amp; Payne",
+    "mentions": 5,
+    "upvotes": 5
+   },
+   {
+    "ticker": "YOU",
+    "name": "CLEAR Secure",
+    "mentions": 5,
+    "upvotes": 22
+   },
+   {
+    "ticker": "META",
+    "name": "Meta Platforms (Facebook)",
+    "mentions": 5,
+    "upvotes": 2537
+   },
+   {
+    "ticker": "EU",
+    "name": "enCore Energy",
+    "mentions": 5,
+    "upvotes": 5
+   },
+   {
+    "ticker": "ICE",
+    "name": "Intercontinental Exchange",
+    "mentions": 4,
+    "upvotes": 68
+   },
+   {
+    "ticker": "ASTS",
+    "name": "AST SpaceMobile",
+    "mentions": 4,
+    "upvotes": 7
+   },
+   {
+    "ticker": "RKLB",
+    "name": "Rocket Lab USA",
+    "mentions": 4,
+    "upvotes": 6
+   },
+   {
+    "ticker": "IREN",
+    "name": "Iris Energy",
+    "mentions": 4,
+    "upvotes": 5
+   },
+   {
+    "ticker": "GLP",
+    "name": "Global Partners LP",
+    "mentions": 4,
+    "upvotes": 19
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet (Google)",
+    "mentions": 4,
+    "upvotes": 17
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "mentions": 3,
+    "upvotes": 7
+   },
+   {
+    "ticker": "IBM",
+    "name": "IBM",
+    "mentions": 3,
+    "upvotes": 7
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron Technology",
+    "mentions": 3,
+    "upvotes": 18
+   },
+   {
+    "ticker": "BC",
+    "name": "Brunswick Corporation",
+    "mentions": 3,
+    "upvotes": 16
+   },
+   {
+    "ticker": "SCHD",
+    "name": "Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF",
+    "mentions": 3,
+    "upvotes": 6
+   },
+   {
+    "ticker": "MOAT",
+    "name": "VanEck Vectors ETF Trust - VanEck Vectors Morningstar Wide Moat ETF",
+    "mentions": 3,
+    "upvotes": -4
+   },
+   {
+    "ticker": "SGOV",
+    "name": "iShares Trust - iShares 0-3 Month Treasury Bond ETF",
+    "mentions": 3,
+    "upvotes": 6
+   },
+   {
+    "ticker": "BAC",
+    "name": "Bank of America",
+    "mentions": 2,
+    "upvotes": 7
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "mentions": 2,
+    "upvotes": 5
+   },
+   {
+    "ticker": "IP",
+    "name": "International Paper",
+    "mentions": 2,
+    "upvotes": 4
+   },
+   {
+    "ticker": "NOW",
+    "name": "ServiceNow",
+    "mentions": 2,
+    "upvotes": 14
+   },
+   {
+    "ticker": "USB",
+    "name": "U.S. Bancorp",
+    "mentions": 2,
+    "upvotes": 4
+   },
+   {
+    "ticker": "IQ",
+    "name": "iQIYI",
+    "mentions": 2,
+    "upvotes": 11
+   },
+   {
+    "ticker": "CRWD",
+    "name": "CrowdStrike",
+    "mentions": 2,
+    "upvotes": 5
+   },
+   {
+    "ticker": "AM",
+    "name": "Antero Midstream",
+    "mentions": 2,
+    "upvotes": 18
+   },
+   {
+    "ticker": "SOXL",
+    "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
+    "mentions": 2,
+    "upvotes": 10
+   },
+   {
+    "ticker": "GCC",
+    "name": "WisdomTree Commodity Services LLC - WisdomTree EnhancedContinuous Comm",
+    "mentions": 2,
+    "upvotes": 3
+   },
+   {
+    "ticker": "ARKK",
+    "name": "ARK Investment Management LLC - ARK Innovation ETF",
+    "mentions": 2,
+    "upvotes": 9
+   },
+   {
+    "ticker": "RIVN",
+    "name": "Rivian",
+    "mentions": 2,
+    "upvotes": 5
+   },
+   {
+    "ticker": "API",
+    "name": "Agora.io",
+    "mentions": 2,
+    "upvotes": 3
+   },
+   {
+    "ticker": "OPT",
+    "name": "Opthea",
+    "mentions": 2,
+    "upvotes": 5
+   },
+   {
+    "ticker": "WAY",
+    "name": "Waystar",
+    "mentions": 2,
+    "upvotes": 8
+   },
+   {
+    "ticker": "SNDK",
+    "name": "Sandisk",
+    "mentions": 2,
+    "upvotes": 5
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "WMT",
+    "name": "Walmart",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "MA",
+    "name": "Mastercard",
+    "mentions": 1,
+    "upvotes": 6
+   },
+   {
+    "ticker": "PG",
+    "name": "Procter & Gamble",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "TSM",
+    "name": "TSMC",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "INTC",
+    "name": "Intel",
+    "mentions": 1,
+    "upvotes": 2
+   },
+   {
+    "ticker": "KO",
+    "name": "Coca-Cola",
+    "mentions": 1,
+    "upvotes": 4
+   },
+   {
+    "ticker": "DIS",
+    "name": "Walt Disney",
+    "mentions": 1,
+    "upvotes": 2
+   },
+   {
+    "ticker": "CSCO",
+    "name": "Cisco",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "BA",
+    "name": "Boeing",
+    "mentions": 1,
+    "upvotes": -1
+   },
+   {
+    "ticker": "ADBE",
+    "name": "Adobe",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "mentions": 1,
+    "upvotes": 2
+   },
+   {
+    "ticker": "NFLX",
+    "name": "Netflix",
+    "mentions": 1,
+    "upvotes": 5
+   },
+   {
+    "ticker": "SAP",
+    "name": "SAP",
+    "mentions": 1,
+    "upvotes": 3
+   },
+   {
+    "ticker": "MCD",
+    "name": "McDonald",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "NVO",
+    "name": "Novo Nordisk",
+    "mentions": 1,
+    "upvotes": 3
+   },
+   {
+    "ticker": "COST",
+    "name": "Costco",
+    "mentions": 1,
+    "upvotes": 2
+   },
+   {
+    "ticker": "BUD",
+    "name": "Anheuser-Busch Inbev",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "TXN",
+    "name": "Texas Instruments",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "BP",
+    "name": "BP",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "RY",
+    "name": "Royal Bank Of Canada",
+    "mentions": 1,
+    "upvotes": 4
+   },
+   {
+    "ticker": "CHTR",
+    "name": "Charter Communications",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "ALL",
+    "name": "Allstate",
+    "mentions": 1,
+    "upvotes": -4
+   },
+   {
+    "ticker": "MO",
+    "name": "Altria Group",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "AMAT",
+    "name": "Applied Materials",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "ANET",
+    "name": "Arista Networks",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "BKNG",
+    "name": "Booking.com",
+    "mentions": 1,
+    "upvotes": 2
+   },
+   {
+    "ticker": "BSX",
+    "name": "Boston Scientific",
+    "mentions": 1,
+    "upvotes": 3
+   },
+   {
+    "ticker": "CAT",
+    "name": "Caterpillar",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "CBOE",
+    "name": "Cboe",
+    "mentions": 1,
+    "upvotes": 0
+   },
+   {
+    "ticker": "CE",
+    "name": "Celanese",
+    "mentions": 1,
+    "upvotes": 13
+   },
+   {
+    "ticker": "CNC",
+    "name": "Centene",
+    "mentions": 1,
+    "upvotes": -1
+   },
+   {
+    "ticker": "CF",
+    "name": "CF Industries",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "CTAS",
+    "name": "Cintas",
+    "mentions": 1,
+    "upvotes": 2
+   },
+   {
+    "ticker": "CL",
+    "name": "Colgate-Palmolive",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "CAG",
+    "name": "Conagra Brands",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "CSX",
+    "name": "CSX Corporation",
+    "mentions": 1,
+    "upvotes": 0
+   },
+   {
+    "ticker": "CVS",
+    "name": "CVS Health",
+    "mentions": 1,
+    "upvotes": 6
+   },
+   {
+    "ticker": "FANG",
+    "name": "Diamondback Energy",
+    "mentions": 1,
+    "upvotes": 0
+   },
+   {
+    "ticker": "DLTR",
+    "name": "Dollar Tree",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "DOW",
+    "name": "Dow",
+    "mentions": 1,
+    "upvotes": 2
+   },
+   {
+    "ticker": "EMR",
+    "name": "Emerson",
+    "mentions": 1,
+    "upvotes": 5
+   },
+   {
+    "ticker": "EL",
+    "name": "Estee Lauder",
+    "mentions": 1,
+    "upvotes": 3
+   },
+   {
+    "ticker": "ES",
+    "name": "Eversource Energy",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "FTNT",
+    "name": "Fortinet",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "GPS",
+    "name": "Gap Inc.",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "GE",
+    "name": "General Electric",
+    "mentions": 1,
+    "upvotes": 0
+   },
+   {
+    "ticker": "GM",
+    "name": "General Motors",
+    "mentions": 1,
+    "upvotes": 2
+   },
+   {
+    "ticker": "GL",
+    "name": "Globe Life",
+    "mentions": 1,
+    "upvotes": 1
+   },
+   {
+    "ticker": "HAL",
+    "name": "Halliburton",
+    "mentions": 1,
+    "upvotes": 1
+   }
+  ]
+ }
+}
