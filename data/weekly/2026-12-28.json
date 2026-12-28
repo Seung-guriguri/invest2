@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-28",
+ "days": [
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26"
+ ],
+ "sources": {
+  "wallstreetbets": [
+   {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "mentions": 978,
+    "upvotes": 4517,
+    "days": 5
+   },
+   {
+    "ticker": "SPY",
+    "name": "SPDR S&amp;P 500 ETF Trust",
+    "mentions": 972,
+    "upvotes": 3079,
+    "days": 5
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron Technology",
+    "mentions": 426,
+    "upvotes": 1138,
+    "days": 5
+   },
+   {
+    "ticker": "QQQ",
+    "name": "Invesco QQQ ETF",
+    "mentions": 343,
+    "upvotes": 599,
+    "days": 5
+   },
+   {
+    "ticker": "SPCX",
+    "name": "SpaceX",
+    "mentions": 187,
+    "upvotes": 1154,
+    "days": 5
+   },
+   {
+    "ticker": "DTE",
+    "name": "DTE Energy",
+    "mentions": 179,
+    "upvotes": 2880,
+    "days": 5
+   },
+   {
+    "ticker": "ASTS",
+    "name": "AST SpaceMobile",
+    "mentions": 151,
+    "upvotes": 1521,
+    "days": 5
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "mentions": 142,
+    "upvotes": 818,
+    "days": 5
+   },
+   {
+    "ticker": "MSTR",
+    "name": "MicroStrategy",
+    "mentions": 129,
+    "upvotes": 387,
+    "days": 5
+   },
+   {
+    "ticker": "GOOG",
+    "name": "Alphabet (Google)",
+    "mentions": 128,
+    "upvotes": 636,
+    "days": 5
+   }
+  ]
+ }
+}
