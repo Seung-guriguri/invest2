@@ -1,0 +1,76 @@
+{
+ "filing_days": [
+  "2026-12-28"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "UTI",
+   "issuer": "UNIVERSAL TECHNICAL INSTITUTE INC",
+   "issuer_cik": "1261654",
+   "score": 11,
+   "breakdown": {
+    "amount": 4,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 1
+   },
+   "sent": true,
+   "total_value": 25243888,
+   "market_cap": 1487667573,
+   "avg_price": 26.5554,
+   "price_at_run": 27.0,
+   "drawdown_52w": 0.48275460077767396,
+   "holding_increase": 0.1774,
+   "cluster_size": 1,
+   "tx_date": "2026-12-23",
+   "filed": "2026-12-28",
+   "insiders": [
+    {
+     "name": "Coliseum Capital Management, LLC",
+     "roles": [
+      "이사"
+     ],
+     "value": 25243888
+    }
+   ]
+  },
+  {
+   "symbol": "XRN",
+   "issuer": "Chiron Real Estate Inc.",
+   "issuer_cik": "1533615",
+   "score": 6,
+   "breakdown": {
+    "amount": 1,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 2
+   },
+   "sent": false,
+   "total_value": 113962,
+   "market_cap": 501254485,
+   "avg_price": 37.9874,
+   "price_at_run": 37.84,
+   "drawdown_52w": 0.039266587748551074,
+   "holding_increase": 0.9804,
+   "cluster_size": 1,
+   "tx_date": "2026-12-28",
+   "filed": "2026-12-28",
+   "insiders": [
+    {
+     "name": "HAWKINS PHILIP L",
+     "roles": [
+      "이사"
+     ],
+     "value": 113962
+    }
+   ]
+  }
+ ]
+}
