@@ -1,0 +1,179 @@
+{
+ "filing_days": [
+  "2026-12-30"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "BORR",
+   "issuer": "Borr Drilling Ltd",
+   "issuer_cik": "1715497",
+   "score": 11,
+   "breakdown": {
+    "amount": 4,
+    "role": 1,
+    "cap": 2,
+    "cluster": 3,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 18200000,
+   "market_cap": 1431623853,
+   "avg_price": 4.55,
+   "price_at_run": 4.66,
+   "drawdown_52w": 0.3163035527340682,
+   "holding_increase": 0.0782,
+   "cluster_size": 3,
+   "tx_date": "2026-12-30",
+   "filed": "2026-12-30",
+   "insiders": [
+    {
+     "name": "Troim Tor Olav",
+     "roles": [
+      "이사"
+     ],
+     "value": 18200000
+    }
+   ]
+  },
+  {
+   "symbol": "STRL",
+   "issuer": "STERLING INFRASTRUCTURE, INC.",
+   "issuer_cik": "874238",
+   "score": 10,
+   "breakdown": {
+    "amount": 2,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 296607,
+   "market_cap": 8712134618,
+   "avg_price": 296.6068,
+   "price_at_run": 285.62,
+   "drawdown_52w": 0.7050684092751736,
+   "holding_increase": 1.5291,
+   "cluster_size": 1,
+   "tx_date": "2026-12-23",
+   "filed": "2026-12-30",
+   "insiders": [
+    {
+     "name": "ROSE B ANDREW",
+     "roles": [
+      "이사"
+     ],
+     "value": 296607
+    }
+   ]
+  },
+  {
+   "symbol": "KYMR",
+   "issuer": "Kymera Therapeutics, Inc.",
+   "issuer_cik": "1815442",
+   "score": 8,
+   "breakdown": {
+    "amount": 4,
+    "role": 1,
+    "cap": 0,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 19999863,
+   "market_cap": 12971330060,
+   "avg_price": 152.1365,
+   "price_at_run": 151.94,
+   "drawdown_52w": 0.16527766925704646,
+   "holding_increase": "new",
+   "cluster_size": 1,
+   "tx_date": "2026-12-28",
+   "filed": "2026-12-30",
+   "insiders": [
+    {
+     "name": "BAKER BROS. ADVISORS LP",
+     "roles": [
+      "이사"
+     ],
+     "value": 19999863
+    }
+   ]
+  },
+  {
+   "symbol": "VTS",
+   "issuer": "Vitesse Energy, Inc.",
+   "issuer_cik": "1944558",
+   "score": 7,
+   "breakdown": {
+    "amount": 1,
+    "role": 3,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 131700,
+   "market_cap": 550661515,
+   "avg_price": 13.17,
+   "price_at_run": 13.07,
+   "drawdown_52w": 0.4251418556212837,
+   "holding_increase": 0.0494,
+   "cluster_size": 1,
+   "tx_date": "2026-12-30",
+   "filed": "2026-12-30",
+   "insiders": [
+    {
+     "name": "Henderson James P",
+     "roles": [
+      "CFO"
+     ],
+     "value": 131700
+    }
+   ]
+  },
+  {
+   "symbol": "EFC",
+   "issuer": "Ellington Financial Inc.",
+   "issuer_cik": "1411342",
+   "score": 5,
+   "breakdown": {
+    "amount": 1,
+    "role": 2,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 0,
+    "holding": 0
+   },
+   "sent": false,
+   "total_value": 115973,
+   "market_cap": 1504319878,
+   "avg_price": 11.5973,
+   "price_at_run": 11.59,
+   "drawdown_52w": 0.1786614664309677,
+   "holding_increase": 0.0157,
+   "cluster_size": 1,
+   "tx_date": "2026-12-29",
+   "filed": "2026-12-30",
+   "insiders": [
+    {
+     "name": "Penn Laurence",
+     "roles": [
+      "CEO",
+      "이사"
+     ],
+     "value": 115973
+    }
+   ]
+  }
+ ]
+}
