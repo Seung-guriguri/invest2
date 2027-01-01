@@ -1,0 +1,76 @@
+{
+ "filing_days": [
+  "2026-12-31"
+ ],
+ "threshold": 7,
+ "candidates": [
+  {
+   "symbol": "NESR",
+   "issuer": "National Energy Services Reunited Corp.",
+   "issuer_cik": "1698514",
+   "score": 12,
+   "breakdown": {
+    "amount": 4,
+    "role": 1,
+    "cap": 1,
+    "cluster": 0,
+    "first_buy": 2,
+    "dip": 1,
+    "holding": 3
+   },
+   "sent": true,
+   "total_value": 10126325,
+   "market_cap": 2166032542,
+   "avg_price": 21.6165,
+   "price_at_run": 21.21,
+   "drawdown_52w": 0.414820667169006,
+   "holding_increase": 2.0439,
+   "cluster_size": 1,
+   "tx_date": "2026-12-29",
+   "filed": "2026-12-31",
+   "insiders": [
+    {
+     "name": "Al-Nowais Yousif Mohammed Ali Nasser",
+     "roles": [
+      "이사"
+     ],
+     "value": 10126325
+    }
+   ]
+  },
+  {
+   "symbol": "BBTX",
+   "issuer": "Bambusa Therapeutics, Inc.",
+   "issuer_cik": "2044950",
+   "score": 7,
+   "breakdown": {
+    "amount": 3,
+    "role": 1,
+    "cap": 2,
+    "cluster": 0,
+    "first_buy": 0,
+    "dip": 1,
+    "holding": 0
+   },
+   "sent": true,
+   "total_value": 1862337,
+   "market_cap": 721409155,
+   "avg_price": 14.6931,
+   "price_at_run": 13.88,
+   "drawdown_52w": 0.29087297341905494,
+   "holding_increase": 0.0926,
+   "cluster_size": 1,
+   "tx_date": "2026-12-30",
+   "filed": "2026-12-31",
+   "insiders": [
+    {
+     "name": "RA CAPITAL MANAGEMENT, L.P.",
+     "roles": [
+      "이사"
+     ],
+     "value": 1862337
+    }
+   ]
+  }
+ ]
+}
